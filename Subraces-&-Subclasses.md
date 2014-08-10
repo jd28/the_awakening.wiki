@@ -1,5 +1,9 @@
 ### [[Home]]
 
+**How to Use:** During race selection select your base race, then click the subrace box and type in EXACTLY the name as it is in the **syntax** prompt below.
+
+**Future Directions:** More subraces can and will be added depending on player interest.
+
 ### Subraces
 
 Note that all subraces with creature appearances can be made 'plain'.  Simply affix **_plain** to the syntax. Example: **Ape_plain**
