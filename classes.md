@@ -1,5 +1,3 @@
-##Classes
-
 * [[Arcane Archer|Arcane-Archer]]
 * Assassin
 * Barbarian
