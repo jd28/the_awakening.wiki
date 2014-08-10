@@ -32,65 +32,84 @@ Commands shown in green must either be sent via tell or targeted with the comman
 * Usage: !eleswarm [elemental damage]
 * Description: Changes the damage type done by the elemental swarm spell.  Where [elemental damage] is acid, cold, fire, elec, or sonic.
 
-#### 
+#### !follow
+* Usage: 
+* Description: Player will follow the targeted character.
+
+#### !help
+* Usage: 
+* Description: Lists the usable chat commands plus explanations.
+
+#### !ignore
+* Usage: 
+* Description: You will not receive tells from the player you send this command to.
+
+#### !unignore
+* Usage: 
+* Description: Removes ignore status.
+
+#### !lfg
+* Usage: 
+* Description: Announces that you are looking for a group in shout.
+
+#### !list
+* Usage: **!list [command]**
+  * Commands:
+    * **emotes** - Lists the usable chat emotes.
+    * **commands** - Lists the usable chat commands.  _NOTE: Most likely this list is out of date._
+    * **ignored** - Lists the players you have chosen to ignore.
+    * **modes** - List combat modes usable with the !mode command.
+* Description: Lists information.
+
+#### !mode
+  * Usage: **!mode [mode]**
+  * Description: Set a combat mode to automatically activate on attack.  (_See !list modes_)
+
+####
   * Usage: 
   * Description: 
 
-#### 
+####
   * Usage: 
   * Description: 
 
-#### 
+####
   * Usage: 
   * Description: 
 
-#### 
+####
+  * Usage: 
+  * Description: 
+
+####
+  * Usage: 
+  * Description: 
+
+####
+  * Usage: 
+  * Description: 
+
+####
+  * Usage: 
+  * Description: 
+
+####
+  * Usage: 
+  * Description: 
+
+####
+  * Usage: 
+  * Description: 
+
+####
+  * Usage: 
+  * Description: 
+
+####
   * Usage: 
   * Description: 
 
 * * *
-
-  <tr>
-    <td>!follow</td>
-    <td>Player will follow the targeted character.</td>
-  </tr>
-  <tr>
-    <td>!help</td>
-    <td>Lists the usable chat commands plus explanations.</td>
-  </tr>
-  <tr>
-    <td>!ignore</td>
-    <td>You will not receive tells from the player you send this command to.</td>
-  </tr>
-  <tr>
-    <td>!unignore</td>
-    <td>Removes ignore status.</td>
-  </tr>
-  <tr>
-    <td>!lfg</td>
-    <td>Announces that you are looking for a group in shout.</td>
-  </tr>
-  <tr>
-    <td>!list emotes</td>
-    <td>Lists the usable chat emotes.</td>
-  </tr>
-  <tr>
-    <td>!list commands</td>
-    <td>Lists the usable chat commands.  NOTE: Most likely this list is out of date.</td>
-  </tr>
-  <tr>
-    <td>!list ignored</td>
-    <td>Lists the players you have chosen to ignore.</td>
-  </tr>
-  <tr>
-    <td>!list modes</td>
-    <td>List combat modes usable with the !mode command.</td>
-  </tr>
-  <tr>
-    <td>!mode</td>
-    <td>Set a combat mode to automatically activate on attack.  (See !list modes)</td>
-  </tr>
-  <tr>
     <td>!mode xpbank</td>
     <td>Syntax: !mode xpbank on or !mode xpbank off
 Turns on xpbank mode on or off.  If you have XP in your bank it allows you to double the XP received from monsters.  Half from the monster, half from your bank.</td>
@@ -143,101 +162,65 @@ Change what shape your PM shifts into with the undead feats.  Where <number> is 
     <td>Lists any quickbars you have saved.</td>
   </tr>
   <tr>
-    <td>!qb save</td>
-    <td>Syntax: !qb save <slot> <name> <bar>
+* !qb save</td>
+* Syntax: !qb save <slot> <name> <bar>
 Saves one of your quickbars into the specified slot (which must be a
-number from 0 to 9). You must specify 1, 2, or 3 for the bar parameter; 1 is the normal quickbar, 2 is the Shift quickbar, and 3 is the Ctrl quickbar.</td>
-  </tr>
-  <tr>
-    <td>!qb <slot></td>
-    <td>Restores the specified quickbar. At this time, only spell slots can be restored. In
-the future, feats and some other abilities will be restorable as well. It is unlikely item slots can be restored due to technical limitations.</td>
-  </tr>
-  <tr>
-    <td>!sb</td>
-    <td>Allows Wizards, Clerics, and Druids to save and restore (the current limit is 3 per character, regardless of class) and modify spell books.
+number from 0 to 9). You must specify 1, 2, or 3 for the bar parameter; 1 is the normal quickbar, 2 is the Shift quickbar, and 3 is the Ctrl quickbar.
+
+* !qb <slot>
+* Restores the specified quickbar. At this time, only spell slots can be restored. In
+the future, feats and some other abilities will be restorable as well. It is unlikely item slots can be restored due to technical limitations.
+
+* !sb
+* Allows Wizards, Clerics, and Druids to save and restore (the current limit is 3 per character, regardless of class) and modify spell books.
 "!sb<class:w,c,d> save <name> <slot:1-3>", where w = wizard, c = cleric, d = druid. Saves your spellbook,  Example: "!sbw save Undead 1" entered into the chat bar would save the current wizard spell book under then name "Undead" in spell book slot 1.
 "!sb <slot:1-3>" = Loads one of your spell books Example: "!sb 1" would load the spell book saved as "Undead" above.
 "!sb list" = Lists your currently saved spell books.
 "!sb<class:w,c,d> empty" = Removes all spells from your current spell book.  Example: "!sbw empty" would remove all memorized spells from your current wizard spell book.
 "!sb<class:w,c,d> fill" = Fills the remaining slots in your spellbook with the last spell selected at each level. Example: "!sbc fill" would fill your current cleric spell book with the last memorized spell at each level, so if you have 1 Heal spell memorized in 6th level spells and the rest of the slots were empty, "!sbc fill" would fill the rest of the 6th level slots with Heal spells.</td>
-  </tr>
-  <tr>
-    <td>!setname</td>
-    <td>Allows the speaker to rename one of their items. The command format is !setname (new name). The command is case-sensitive. Example: To rename item Longsword to Sam's Sword: !setname Sam's Sword. </td>
-  </tr>
-  <tr>
-    <td>!skillcheck</td>
-    <td>Allows players to roll checks against a specific skill and DC. The command format is !skillcheck (skill#) (DC#) . Example: A DC 20 Discipline Check would be spoken as follows: !skillcheck 3 20 . The result will be displayed in floating text above the player. A list of skill numbers can be called up using the !skillslist command.  NOTE: This might not include all modifiers.</td>
-  </tr>
-  <tr>
-    <td>!skillslist</td>
-    <td>Sends a list of the skills and matching skill numbers to the players combat log, for easy reference when using the !skillcheck command to do skill checks.</td>
-  </tr>
-  <tr>
-    <td>!summon offense</td>
-    <td>Summon will only do offensive actions.</td>
-  </tr>
-  <tr>
-    <td>!summon defense</td>
-    <td>Summon will only do defensive actions.</td>
-  </tr>
-  <tr>
-    <td>!summon spells off</td>
-    <td>Summon should use NO magic/spells.</td>
-  </tr>
-  <tr>
-    <td>!summon spells on</td>
-    <td>Summon will magic/spells according to the default AI.</td>
-  </tr>
-  <tr>
-    <td>!summon clear</td>
-    <td>Clears all settings.</td>
-  </tr>
-  <tr>
-    <td>!summon state</td>
-    <td>Sends your summons current settings to the combat log.</td>
-  </tr>
-  <tr>
-    <td>!time2reset</td>
-    <td>Sends the time until the next reset.</td>
-  </tr>
-  <tr>
-    <td>!wpac</td>
-    <td>Changes weapon visual to acid.</td>
-  </tr>
-  <tr>
-    <td>!wpco</td>
-    <td>Changes weapon visual to cold.</td>
-  </tr>
-  <tr>
-    <td>!wpel</td>
-    <td>Changes weapon visual to electric.</td>
-  </tr>
-  <tr>
-    <td>!wpev</td>
-    <td>Changes weapon visual to evil.</td>
-  </tr>
-  <tr>
-    <td>!wpfi</td>
-    <td>Changes weapon visual to fire.</td>
-  </tr>
-  <tr>
-    <td>!wpho</td>
-    <td>Changes weapon visual to holy.</td>
-  </tr>
-  <tr>
-    <td>!wpso</td>
-    <td>Changes weapon visual to sonic.</td>
-  </tr>
-  <tr>
-    <td>!wpnone</td>
-    <td>Removes weapon visual.</td>
-  </tr>
-  <tr>
-    <td>!xpbank</td>
-    <td>Allows players to use their XP Banks. To see how many experience points are in your bank use "!xpbank". To withdraw XP use "!xpbank withdraw <amount>", e.g. "!xpbank withdraw 1000" would take 1000XP from your bank and give it to your current character. XP Banks are shared among all characters under the same player login. Currently the only way to deposit is by deleting a character.</td>
-  </tr>
-</table>
+
+#### !setname
+* Usage: **!setname [name]**
+* Example: To rename item Longsword to Sam's Sword: **!setname Sam's Sword**.
+* Allows the speaker to rename one of their items. The command is case-sensitive. 
+
+#### !skillcheck
+* Allows players to roll checks against a specific skill and DC. The command format is !skillcheck (skill#) (DC#) . Example: A DC 20 Discipline Check would be spoken as follows: !skillcheck 3 20 . The result will be displayed in floating text above the player. A list of skill numbers can be called up using the !skillslist command.  NOTE: This might not include all modifiers.
+
+* !skillslist
+* Sends a list of the skills and matching skill numbers to the players combat log, for easy reference when using the !skillcheck command to do skill checks.
+
+* !summon offense
+* Summon will only do offensive actions.
+* !summon defense
+* Summon will only do defensive actions.
+* !summon spells off
+* Summon should use NO magic/spells.
+* !summon spells on
+* Summon will magic/spells according to the default AI.
+* !summon clear
+* Clears all settings.
+* !summon state
+* Sends your summons current settings to the combat log.
+* !time2reset
+* Sends the time until the next reset.
+* !wpac
+* Changes weapon visual to acid.
+* !wpco
+* Changes weapon visual to cold.
+* !wpel
+* Changes weapon visual to electric.
+* !wpev
+* Changes weapon visual to evil.
+* !wpfi
+* Changes weapon visual to fire.
+* !wpho
+* Changes weapon visual to holy.
+* !wpso
+* Changes weapon visual to sonic.
+* !wpnone
+* Removes weapon visual.
+* !xpbank
+* Allows players to use their XP Banks. To see how many experience points are in your bank use "!xpbank". To withdraw XP use "!xpbank withdraw <amount>", e.g. "!xpbank withdraw 1000" would take 1000XP from your bank and give it to your current character. XP Banks are shared among all characters under the same player login. Currently the only way to deposit is by deleting a character.
 
 (* Original Version Taken from NWVault posting, original author: FunkySwerve)
