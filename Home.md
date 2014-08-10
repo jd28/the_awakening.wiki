@@ -9,16 +9,12 @@
   * [[Skills]]
   * [[Spells]]
 * **[[Subraces & Subclasses]]**
+* **SIMTools:** We use a heavily modified version of the excellent chat System created by Funkyswerve.
+  * [[Emotes]]
+  * [[Commands]]
+* **[[Legendary Levels]]:** 
 
 * * *
-
-### SIMTools
-We use a heavily modified version of the excellent chat System created by Funkyswerve.
-* [[Emotes]]
-* [[Commands]]
-
-* * *
-
 
 ### Character Names
 * The following characters are not allowed in player names: **/**, **"**, **~**, **<**, **>**
