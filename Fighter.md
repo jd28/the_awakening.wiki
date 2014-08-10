@@ -19,6 +19,6 @@
     * Bullheaded: Epic Prowess can be converted to 1 point of Strength. Command: !convert ep str
     * Luck of Heroes: Epic Prowess can be converted into 1 point of Dexterity. Command: !convert ep dex
 
-* **Epic Weapon Specialization: **Now grants +4 to damage. So characters with EWS will have in total +6 damage.
-* **Superior Epic Weapon Specialization: **Grants an extra +4 damage. So Characters with LWS will have in total +10 damage.
-* **Legendary Weapon Specialization: **Grants an extra +6 damage. So Characters with LWS will have in total +16 damage.
+* **Epic Weapon Specialization:** Now grants +4 to damage. So characters with EWS will have in total +6 damage.
+* **Superior Epic Weapon Specialization:** Grants an extra +4 damage. So Characters with LWS will have in total +10 damage.
+* **Legendary Weapon Specialization:** Grants an extra +6 damage. So Characters with LWS will have in total +16 damage.
