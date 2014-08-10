@@ -1,5 +1,15 @@
 Welcome to the the_awakening wiki!
 
+### Customizations
+* [[Abilities]]
+* [[Classes]]
+* [[Feats]]
+* [[Items]]
+* [[Skills]]
+* [[Spells]]
+
+* * *
+
 ### Character Names
 * The following characters are not allowed in player names: **/**, **"**, **~**, **<**, **>**
 * Any character with **[TEST]** in their name will have access to a testing center where players can test out builds and fight a small selection of the modules foes.
@@ -21,11 +31,3 @@ Unfortunately bugs will occur in any complex system, here are some things you ca
 * If the bug is a character bug please include the name of the character in your report so that it can be analyzed.  Don’t delete it until the issue is resolved
 
 * * *
-
-### Customizations
-* [[Abilities]]
-* [[Classes]]
-* [[Feats]]
-* [[Items]]
-* [[Skills]]
-* [[Spells]]
