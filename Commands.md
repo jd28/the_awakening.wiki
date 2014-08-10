@@ -1,3 +1,5 @@
+[[Home]]
+
 Commands shown in purple can use via chat. They can be typed into any chat channel (party, talk, shout, etc.) and have the same effect in all of them. They are case insensitive.
 
 Commands shown in green must either be sent via tell or targeted with the command targeter or the Feat Player Tool 1.*
