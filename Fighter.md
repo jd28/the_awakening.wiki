@@ -5,7 +5,7 @@
 **Class Customizations**
 * ~~**Level 20:** Fighters become able to take Superior Epic Weapon Specialization.~~
 * **Level 30:** Fighters with 30+ base strength may use their Discipline for AC, like Tumble.  I.e. +1 ac per 5 points of base Discipline.
-* **Level 35: **Fighter receives Epic Dodge free, regardless of whether he/she qualifies.
+* **Level 35:** Fighter receives Epic Dodge free, regardless of whether he/she qualifies.
 * ~~**Level 40:** Fighters become able to take Legendary Weapon Specialization~~
 * **Level 45: **At level 45 fighters are able to choose an optional Fighting Style.  The receive requirements and benefits listed below, and also special combat animations (with the custom hak).  This choice is one-time only and permanent.  The animations may be turned on or off.  These are not available to Paragons.
     * **Fencer **(Single Wielder): A fighter using this style is able to use their Discpline AC bonus regardless of their Strength ability level.  However, to receive the bonus, they may not wear a shield, wield two-handed, or wield an off-hand weapon.
