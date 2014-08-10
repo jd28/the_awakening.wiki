@@ -2,9 +2,9 @@
 
 [Blackguard on NWNWiki](http://nwn.wikia.com/wiki/Blackguard)
 
-**Class Customizations**
+**Class Customization**
 
-* **Level 7: **Blackguards receive Rogue Sneak Attack 1 at level 7.
+* **Level 7:** Blackguards receive Rogue Sneak Attack 1 at level 7.
 
 * **Level 15:** Contagion: Note: this feat has been moved from level 7 to level 15.
 
