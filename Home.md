@@ -6,6 +6,8 @@ Welcome to the the_awakening wiki!
 
 [[Feats]]
 
+[[Items]]
+
 [[Skills]]
 
 [[Spells]]
