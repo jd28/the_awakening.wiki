@@ -1,12 +1,12 @@
 Welcome to the the_awakening wiki!
 
-*Character Names*
+### Character Names
 * The following characters are not allowed in player names: **/**, **"**, **~**, **<**, **>**
 * Any character with **[TEST]** in their name will have access to a testing center where players can test out builds and fight a small selection of the modules foes.
 
 * * *
 
-*Rules*
+### Rules
 * Please report exploits, don't use them especially if you feel they might be in anyway game breaking.
 * Please do not attack, berate, harass other players.  Doing so on the party or shout channels is never appropriate, even if the person in question is no longer a player on the server.
 * Be aware of other players on the server, some young people do play, so if you're unsure what you're going to say or do is age appropriate for the audience.  DON'T say it.  Rule of Thumb: keep profanity off the party channel, NEVER use it on shout.
@@ -14,7 +14,7 @@ Welcome to the the_awakening wiki!
 
 * * *
 
-*Bug Reporting*
+### Bug Reporting
 Unfortunately bugs will occur in any complex system, here are some things you can do to help squash them as quickly as possible.
 * Be as specific as possible.  If the only information is some vague thing is wrong, then the only thing we can do is attempt to test everything.  This can take a tremendous amount of time and so it’s a great help to know precisely what the issue is if it’s known.
 * If possible to try to recreate the bug.
@@ -22,14 +22,10 @@ Unfortunately bugs will occur in any complex system, here are some things you ca
 
 * * *
 
-[[Abilities]]
-
-[[Classes]]
-
-[[Feats]]
-
-[[Items]]
-
-[[Skills]]
-
-[[Spells]]
+### Customizations
+* [[Abilities]]
+* [[Classes]]
+* [[Feats]]
+* [[Items]]
+* [[Skills]]
+* [[Spells]]
