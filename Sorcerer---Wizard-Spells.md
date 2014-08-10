@@ -1,3 +1,5 @@
+### [[Home]] | [[Spells]]
+
 **Cantrips**
 * **Acid Splash:** 1d4 of acid damage to a maximum of 15d4.
 * **Electric Jolt:** 1d4 of electrical damage to a maximum of 15d4.
