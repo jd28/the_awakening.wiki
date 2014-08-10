@@ -1,12 +1,13 @@
 # Welcome to The Awakening wiki!
 
-### Customizations
-* [[Abilities]]
-* [[Classes]]
-* [[Feats]]
-* [[Items]]
-* [[Skills]]
-* [[Spells]]
+### Features
+* #### Customizations
+  * [[Abilities]]
+  * [[Classes]]
+  * [[Feats]]
+  * [[Items]]
+  * [[Skills]]
+  * [[Spells]]
 
 * * *
 
