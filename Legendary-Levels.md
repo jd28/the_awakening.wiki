@@ -1,4 +1,4 @@
-*Legendary Levels*
+[[Home]]
 
 Our Legendary Levels provide a true 1-60 leveling system.  All levels that you take, tho the process is still conversation based, are totally real and no different than the levels you take 1-40.  They are fully cross-classable and relevelable all the way to level 60.
 
