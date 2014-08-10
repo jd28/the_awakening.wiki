@@ -1,4 +1,4 @@
-Welcome to the the_awakening wiki!
+# Welcome to The Awakening wiki!
 
 ### Customizations
 * [[Abilities]]
