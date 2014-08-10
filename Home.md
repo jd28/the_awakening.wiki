@@ -1,7 +1,8 @@
 # Welcome to The Awakening wiki!
 
 ### Features
-* #### Customizations
+* Customizations
+The Awakening features many systems and modifications to enhance (mostly) the NWN experience.
   * [[Abilities]]
   * [[Classes]]
   * [[Feats]]
