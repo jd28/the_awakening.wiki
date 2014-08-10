@@ -204,9 +204,9 @@ Note that all subraces with creature appearances can be made 'plain'.  Simply af
 
 Subclasses allow players to modify their characters, while retaining the appearance of their normal race.
 
-**How to Use: **During race selection select your base race, then click the subrace box and type in EXACTLY the name as it is in the **syntax** prompt below.
+**How to Use:** During race selection select your base race, then click the subrace box and type in EXACTLY the name as it is in the **syntax** prompt below.
 
-**Future Directions: **More subclasses can and will be added depending on player interest.  Others that like Paragon have class level restrictions are a possibility as well.
+**Future Directions:** More subclasses can and will be added depending on player interest.  Others that like Paragon have class level restrictions are a possibility as well.
 
 **Acrobat**
 * Syntax: Acrobat
