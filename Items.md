@@ -12,57 +12,46 @@ Fire Wheel.
 <table>
   <tr>
     <td>Weapon</td>
-    <td>Proficiency</td>
     <td>Map</td>
   </tr>
   <tr>
     <td>Assassin Dagger</td>
-    <td></td>
     <td>Dagger</td>
   </tr>
   <tr>
     <td>Double Scimitar</td>
-    <td></td>
     <td>Two-bladed Sword</td>
   </tr>
   <tr>
     <td>Falchion and Falchion 2</td>
-    <td></td>
     <td>Great Sword</td>
   </tr>
   <tr>
     <td>Heavy Mace</td>
-    <td></td>
     <td>Mace</td>
   </tr>
   <tr>
     <td>Maul</td>
-    <td></td>
     <td>Warhammer</td>
   </tr>
   <tr>
     <td>Heavy Pick and Light Pick</td>
-    <td></td>
     <td>Sickle</td>
   </tr>
   <tr>
     <td>Katar</td>
-    <td>Exotic</td>
     <td>Kukri</td>
   </tr>
   <tr>
     <td>Short Spear</td>
-    <td></td>
     <td>Spear</td>
   </tr>
   <tr>
     <td>One-Handed Trident </td>
-    <td></td>
     <td>Trident</td>
   </tr>
   <tr>
     <td>Sai, Nunchuku, Wind Fire Wheel</td>
-    <td>Exotic</td>
     <td>Kama</td>
   </tr>
 </table>
