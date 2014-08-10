@@ -1,18 +1,14 @@
 # Welcome to The Awakening wiki!
 
 ### Features
-* Customizations<br>The Awakening features many systems and modifications to enhance (mostly) the NWN experience.
-
+* **Customizations:** The Awakening features many systems and modifications to enhance (mostly) the NWN experience.  The server is also quite unique in potential for future enhancements.
   * [[Abilities]]
   * [[Classes]]
   * [[Feats]]
   * [[Items]]
   * [[Skills]]
   * [[Spells]]
-
-* * *
-
-### [[Subraces & Subclasses]]
+* **[[Subraces & Subclasses]]**
 **How to Use:** During race selection select your base race, then click the subrace box and type in EXACTLY the name as it is in the **syntax** prompt below.
 
 **Future Directions:** More subraces can and will be added depending on player interest.
