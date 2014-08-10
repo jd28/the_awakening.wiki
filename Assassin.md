@@ -17,7 +17,7 @@
 * **Level 45**: Contagion duration increases to 10 rounds and the number of uses increases to 2 per day.
 
 ### Feat Customizations
-* Contagion: Contagion now functions as the mechanism for poisoning ones enemies.  It raises AB by +20 for 2 rounds.  Any target hit will suffer wounding that will last 5 rounds and will do +1 per 5 levels of Assassin.  The wounding effect does not stack.  We will add more poisons and variations in time.
+* **Contagion**: Contagion now functions as the mechanism for poisoning ones enemies.  It raises AB by +20 for 2 rounds.  Any target hit will suffer wounding that will last 5 rounds and will do +1 per 5 levels of Assassin.  The wounding effect does not stack.  We will add more poisons and variations in time.
 * **Darkness**:
   * Duration: 1 round per Assassin level.
   * Damage Bonus: +1 point of negative damage per 5 per Assassin levels.  This damage is applied to the weapons the Assassin is wielding.
