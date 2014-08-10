@@ -12,7 +12,7 @@
 * **SIMTools:** We use a heavily modified version of the excellent chat System created by Funkyswerve.
   * [[Emotes]]
   * [[Commands]]
-* **[[Legendary Levels]]:** The Awakening Legendary Levels were originally based on the Higher Ground Legendary Level system developed by Funkyswerve.  However, we have *radically* altered the system to the point that they are now fairly different. 
+* **[[Legendary Levels]]:** The Awakening Legendary Levels were originally based on the Higher Ground Legendary Level system developed by Funkyswerve.  However, we have altered the system to the point that they are now fairly different. 
 
 * * *
 
