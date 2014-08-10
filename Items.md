@@ -11,8 +11,8 @@ Fire Wheel.
 
 <table>
   <tr>
-    <td>Weapon</td>
-    <td>Map</td>
+    <td><b>Weapon</b></td>
+    <td><b>Map</b></td>
   </tr>
   <tr>
     <td>Assassin Dagger</td>
