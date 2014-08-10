@@ -1,4 +1,4 @@
-[[Home]] | [[Spells]]
+### [[Home]] | [[Spells]]
 
 **1st Level Spells**
 * **Camouflage:** Grants 20% concealment, in addition to the skill bonus.
