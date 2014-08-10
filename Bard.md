@@ -1,3 +1,5 @@
+### [[Home]] | [[Classes]]
+
 [Bards on NWNWiki](http://nwn.wikia.com/wiki/Bard)
 
 **Future Directions:**
