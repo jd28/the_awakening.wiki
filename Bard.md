@@ -1,4 +1,4 @@
-[Bards on NWNWiki]http://nwn.wikia.com/wiki/Bard)
+[Bards on NWNWiki](http://nwn.wikia.com/wiki/Bard)
 
 **Future Directions:**
 
