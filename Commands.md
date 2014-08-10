@@ -4,11 +4,11 @@ Commands shown in purple can use via chat. They can be typed into any chat chann
 
 Commands shown in green must either be sent via tell or targeted with the command targeter or the Feat Player Tool 1.*
 
-#### !afk<br>
+#### !afk
   * Usage: !afk [message]
   * Description: Sets your status to afk and also allows you to set an optional message to inform other players when you might be back.
 
-* !unafk
+#### !unafk
   * Usage: !unafk
   * Description: Removes your afk status.
 
@@ -16,22 +16,24 @@ Commands shown in green must either be sent via tell or targeted with the comman
   * Usage: !anon
   * Description: Hides your class, experience, area, and party member information from other players using the !playerinfo command.
 
-* !unanon
+#### !unanon
   * Usage: !unanon
   * Description: Removes your anonymous status, allowing other players to see your class, experience, area, and partymember information.
 
-* !d
+#### !d
   * Usage: **!d [sides]** or **!d [dice] [sides]**
   * Example: **!d 100** rolls a 1d100.  **!d 2 100** rolls 2d100.
   * Description: Rolls dice.
 
-* !delete
+#### !delete
   * Description: Deletes the target character. It will ask for confirmation by repetition of the command combined with the target's public cd key, as shown in the !playerinfo command.  Upon deletion a portion of your characters XP will be deposited in your XP Bank.
 
-* !eleswarm</td>
-  * Usage: !eleswarm [elemental damage]
-  * Description: Changes the damage type done by the elemental swarm spell.  Where [elemental damage] is acid, cold, fire, elec, or sonic.
+#### !eleswarm
+* Usage: !eleswarm [elemental damage]
+* Description: Changes the damage type done by the elemental swarm spell.  Where [elemental damage] is acid, cold, fire, elec, or sonic.
 
+#### 
+  * Description
 * * *
 
   <tr>
