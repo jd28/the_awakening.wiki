@@ -11,7 +11,7 @@ Commands shown in green must either be sent via tell or targeted with the comman
   </tr>
   <tr>
     <td>!afk</td>
-    <td>Syntax: !afk <message>
+    <td>Syntax: !afk [message]
 Sets your status to afk and also allows you to set an optional message to inform other players when you might be back.</td>
   </tr>
   <tr>
