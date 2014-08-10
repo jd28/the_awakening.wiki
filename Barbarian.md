@@ -1,12 +1,12 @@
 Barbarian on NWNWiki
 
-Class Customizations
+### Class Customizations
 * All rage AC decreases have been removed.
 * Barbarian Damage Reduction does not increase passed level 40 (_This is probably incorrect_).
 * **Level 40**: Terrifying Rage adds -5% Physical Vulnerability to Frightened enemies.
 * **Level 45**: Ancestral Savagery: At level 45 Barbarians receive +5% physical immunity while Raged.
 
-Feat Changes
+### Feat Changes
 * **Barbarian Rage**: +4 Constitution and Strength.  +2 Attack Bonus, +3 Temporary Hit Points per Barbarian Level, +4 Bludgeoning Damage.
 * **Greater Rage**: +6 Constitution and Strength.  +4 Attack Bonus, +4 Temporary Hit Points per Barbarian Level, +6 Bludgeoning Damage.
 * **Thundering Rage**:  1d6 + 1 per 2 Barbarian levels of on hit Sonic damage.  
