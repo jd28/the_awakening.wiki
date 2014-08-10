@@ -1,7 +1,7 @@
 ##Classes
 
 * [[Arcane Archer|classes/arcane_archer]]\
-* [Arcane Archer](classes/arcane_archer.md)
+* [Arcane Archer](classes/arcane_archer)
 * Assassin
 * Barbarian
 * Bard
