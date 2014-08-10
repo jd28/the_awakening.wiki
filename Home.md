@@ -1,3 +1,3 @@
 Welcome to the the_awakening wiki!
 
-[[classes]]
+[[Classes]]
