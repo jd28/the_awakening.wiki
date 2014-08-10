@@ -1,3 +1,5 @@
+### [[Home]]
+
 **Blind Fight:** This feat has not changed, only the message shown in the combat log. That is, instead of seeing the base concealment you will see the concealment as modified by this feat and others that effect it.
 
 **Blinding Speed:**
