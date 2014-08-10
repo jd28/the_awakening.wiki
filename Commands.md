@@ -4,6 +4,11 @@ Commands shown in purple can use via chat. They can be typed into any chat chann
 
 Commands shown in green must either be sent via tell or targeted with the command targeter or the Feat Player Tool 1.*
 
+!afk
+* Usage: !afk [message]
+* Description: Sets your status to afk and also allows you to set an optional message to inform other players when you might be back.
+
+
 <table>
   <tr>
     <td>Command</td>
@@ -11,8 +16,6 @@ Commands shown in green must either be sent via tell or targeted with the comman
   </tr>
   <tr>
     <td>!afk</td>
-    <td>Syntax: !afk [message]
-Sets your status to afk and also allows you to set an optional message to inform other players when you might be back.</td>
   </tr>
   <tr>
     <td>!unafk</td>
