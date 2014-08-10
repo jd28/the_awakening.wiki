@@ -2,7 +2,9 @@
 
 ### Subraces
 
-#### Subraces - Dwarf
+Note that all subraces with creature appearances can be made 'plain'.  Simply affix **_plain** to the syntax. Example: **Ape_plain**
+
+#### Dwarf
 **Arctic Dwarf**
 * Syntax: Dwarf-arctic
 * Stats: +4 Constitution
@@ -25,7 +27,7 @@
 * Feats: Exotic Weapon Proficiency, Weapon Specialization: Dwarven Waraxe
 * Special Ability: Avalanche (Earthquake): 3 times a day the mountain dwarf can cast a special Earthquake at their character level. I.e. a 60th level Mountain Dwarf will cast a 60th level Earthquake.
 
-### Subraces - Elf
+#### Elf
 **Drow (Male only)**
 * Syntax: Drow-male
 * Stats: +2 Dexterity, +2 Intelligence
@@ -68,7 +70,7 @@
 * Feats: Weapon Focus Longbow, Point Blank Shot
 * Special Ability: Wood elves receive concealment equal to 10 + base hide skill in all natural outdoor environments (max 60%)
 
-### Subraces - Gnome
+#### Gnome
 **Svirfneblin**
 * Syntax: Gnome-svirfneblin
 * Stats: +2 Dexterity, +2 Wisdom
@@ -82,7 +84,7 @@
 * Feats: Defensive Roll, Sneak attack +5d6
 * Special Ability: (Displacement): 3 times per day the Whisper Gnome can use his/her mastery of stealth to gain 10 +1% conceal per rank in hide (max 40)
 
-### Subraces - Half-Elf
+#### Half-Elf
 **Dryad**
 * Syntax: Dryad
 * Stats: +6 Charisma, +2 Wisdom
@@ -111,7 +113,7 @@
 * Feats: Artist, Favored Enemy: Aberration
 * Gender: Male Only
 
-### Subraces - Half-Orc
+#### Half-Orc
 **Ape**
 * Syntax: Ape
 * Stats: +2 Strength, +4 Dexterity, +2 Constitution, -2 Wisdom, -2 Charisma
@@ -138,7 +140,7 @@
 * Feats: Knockdown, Darkvision, Freedom.
 * Special Ability: King of the Jungle: Once per day Wemics may cast a special Warcry. All original spell effects are retained with a bonus of 1d6 Sonic and 1d6 Divine damage done to all enemies in a 10 meter radius. Duration: 1 round per character level.
 
-*Subraces - Halfling*
+#### Halfling
 **Brownie**
 * Stats: +4 Dexterity, +2 Charisma
 * Feats: Dodge, Mobility
@@ -167,7 +169,7 @@
 * Special Ability: Lock Opening. The Pixie can open any lock without fail, one time per day, as long as a key is not required.
 * Restrictions: Can only use tiny weapons and cloth armor
 
-*Subraces - Human*
+#### Human
 **Aasimar**
 * Syntax: Aasimar
 * Stats: +2 Wisdom, +4 Charisma
@@ -207,161 +209,101 @@ Subclasses allow players to modify their characters, while retaining the appeara
 **Future Directions: **More subclasses can and will be added depending on player interest.  Others that like Paragon have class level restrictions are a possibility as well.
 
 **Acrobat**
-
-Syntax: Acrobat
-
-Ability Bonus: +4 Dexterity +2 Constitution
-
-Feat Bonus: Dodge
+* Syntax: Acrobat
+* Ability Bonus: +4 Dexterity +2 Constitution
+* Feat Bonus: Dodge
 
 **Ascetic**
-
-Syntax: Ascetic
-
-Stats: +2 Dexterity, +4 Wisdom
-
-Bonus Feat: Intuitive strike
+* Syntax: Ascetic
+* Stats: +2 Dexterity, +4 Wisdom
+* Bonus Feat: Intuitive strike
 
 **Crusader**
-
-Syntax: Crusader
-
-Stats: +2 Strength, +4 Charisma
-
-Feat Bonus: Power Attack
+* Syntax: Crusader
+* Stats: +2 Strength, +4 Charisma
+* Feat Bonus: Power Attack
 
 **Curate**
-
-Syntax: Curate
-
-Stats: +4 Wisdom, +2 Charisma
-
-Bonus Feat: Power Attack
+* Syntax: Curate
+* Stats: +4 Wisdom, +2 Charisma
+* Bonus Feat: Power Attack
 
 **Dragon Slayer**
-
-Syntax: Dragon-slayer
-
-Stats: +2 Strength, +4 Constitution
-
-Feat Bonus: Exotic Weapon Proficiency
+* Syntax: Dragon-slayer
+* Stats: +2 Strength, +4 Constitution
+* Feat Bonus: Exotic Weapon Proficiency
 
 **Friar**
-
-Syntax: Friar
-
-Stats: +4 Dexterity, +2 Wisdom
-
-Bonus Feat: Weapon Finesse
+* Syntax: Friar
+* Stats: +4 Dexterity, +2 Wisdom
+* Bonus Feat: Weapon Finesse
 
 **Gypsy**
-
-Syntax: Gypsy
-
-Stats: +2 Strength, +4 Wisdom
-
-Feat Bonus: Blind Fight
+* Syntax: Gypsy
+* Stats: +2 Strength, +4 Wisdom
+* Feat Bonus: Blind Fight
 
 **Hunter **
-
-Syntax: Hunter
-
-Abilities: +4 Dexterity, +2 Wisdom
-
-Feat Bonus: Keen Sense
+* Syntax: Hunter
+* Abilities: +4 Dexterity, +2 Wisdom
+* Feat Bonus: Keen Sense
 
 **Jester**
-
-Syntax: Jester
-
-Stats: +4 Dexterity, +2 Constitution
-
-Feat Bonus: Mobility
+* Syntax: Jester
+* Stats: +4 Dexterity, +2 Constitution
+* Feat Bonus: Mobility
 
 **Knight**
-
-Syntax: Knight
-
-Stats: +4 Strength, +2 Wisdom
-
-Feat Bonus: Power Attack
+* Syntax: Knight
+* Stats: +4 Strength, +2 Wisdom
+* Feat Bonus: Power Attack
 
 **Larcenist**
-
-Syntax: Larcenist
-
-Ability Bonus: +4 Dexterity, +2 Intelligence
-
-Feat Bonus: Skill Focus: Open Lock
+* Syntax: Larcenist
+* Ability Bonus: +4 Dexterity, +2 Intelligence
+* Feat Bonus: Skill Focus: Open Lock
 
 **Meathead**
-
-Syntax: Meathead
-
-Ability Bonus: +4 Strength, +2 Constitution
-
-Feat Bonus: Toughness
+* Syntax: Meathead
+* Ability Bonus: +4 Strength, +2 Constitution
+* Feat Bonus: Toughness
 
 **Minstrel**
-
-Syntax: Minstrel
-
-Stats: +2 Dexterity, +4 Charisma
-
-Feat Bonus: Artist
+* Syntax: Minstrel
+* Stats: +2 Dexterity, +4 Charisma
+* Feat Bonus: Artist
 
 **Pagan**
+* Syntax: Pagan
+* Stats: +2 Dexterity, +4 Wisdom
+* Feat Bonus: Combat Casting
 
-Syntax: Pagan
-
-Stats: +2 Dexterity, +4 Wisdom
-
-Feat Bonus: Combat Casting
-
-**Paragon **- For those who enjoy playing pure classes.
-
-Syntax: Paragon
-
-Class Restrictions: Paragon's are limited to pure normal classes or 50 of a single prestige classes (you are free to choose the other 10 levels).
-
-Stats: All abilities are set to 20, this occurs BEFORE any racial bonuses.
+**Paragon** - For those who enjoy playing pure classes.
+* Syntax: Paragon
+* Class Restrictions: Paragon's are limited to pure normal classes or 50 of a single prestige classes (you are free to choose the other 10 levels).
+* Stats: All abilities are set to 20, this occurs BEFORE any racial bonuses.
 
 **Sage**
-
-Syntax: Sage
-
-Ability Bonus: +4 Wisdom, +2 Charisma
-
-Feat Bonus: Courteous Magocracy
+* Syntax: Sage
+* Ability Bonus: +4 Wisdom, +2 Charisma
+* Feat Bonus: Courteous Magocracy
 
 **Scholar**
-
-Syntax: Scholar
-
-Abilities: +4 Intelligence. +2 Wisdom
-
-Feat Bonus: Combat Casting
+* Syntax: Scholar
+* Abilities: +4 Intelligence. +2 Wisdom
+* Feat Bonus: Combat Casting
 
 **Sniper**
-
-Syntax: Sniper
-
-Stats: +4 Dexterity, +2 Constitution
-
-Feat: Point Blank Shot
+* Syntax: Sniper
+* Stats: +4 Dexterity, +2 Constitution
+* Feat: Point Blank Shot
 
 **Swashbuckler**
-
-Syntax: Swashbuckler
-
-Stats: +4 Dexterity, +2 Charisma
-
-Feat Bonus: Weapon Finesse
+* Syntax: Swashbuckler
+* Stats: +4 Dexterity, +2 Charisma
+* Feat Bonus: Weapon Finesse
 
 **Zealot**
-
-Syntax: Zealot
-
-Stats: +4 Strength, +2 Charisma
-
-Bonus Feat: Power Attack
+* Syntax: Zealot
+* Stats: +4 Strength, +2 Charisma
+* Bonus Feat: Power Attack
