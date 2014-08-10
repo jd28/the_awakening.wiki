@@ -1,3 +1,5 @@
+### [[Home]] | [[Classes]]
+
 [Master Harper on NWNWiki](http://nwn.wikia.com/wiki/Harper_scout)
 
 **Class Customizations**
