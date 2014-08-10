@@ -3,7 +3,7 @@
 [Monk on NWNWiki ](http://nwn.wikia.com/wiki/Monk)
 
 **Class Customizations**
-* Monk Speed and SR does not increase beyond 40th level.
+* ~~Monk Speed and SR does not increase beyond 40th level.~~
 * **Level 45:** At level 45 monks are able to choose an optional Fighting Style.  The receive requirements and benefits listed below, and also special combat animations (with the custom hak).  This choice is one-time only and permanent.  The animations may be turned on or off.  These are available to non-Paragons only.  These are UNARMED styles only.  They would work in two cases: unarmed monks and unarmed shifted shapes.
     * **Tiger Fang**:
         * **Bonus**: An additional +1 per six Monk levels toward unarmed damage bonus.
