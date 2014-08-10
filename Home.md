@@ -10,6 +10,12 @@ Welcome to the the_awakening wiki!
 
 * * *
 
+### Subraces & Subclasses
+**How to Use:** During race selection select your base race, then click the subrace box and type in EXACTLY the name as it is in the **syntax** prompt below.
+**Future Directions:** More subraces can and will be added depending on player interest.
+
+* * *
+
 ### SIMTools
 We use a heavily modified version of the excellent chat System created by Funkyswerve.
 * [[Emotes]]
