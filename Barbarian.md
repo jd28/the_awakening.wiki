@@ -1,3 +1,5 @@
+### [[Home]] | [[Classes]]
+
 Barbarian on NWNWiki
 
 ### Class Customizations
