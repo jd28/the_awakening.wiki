@@ -5,20 +5,20 @@ Commands shown in purple can use via chat. They can be typed into any chat chann
 Commands shown in green must either be sent via tell or targeted with the command targeter or the Feat Player Tool 1.*
 
 #### !afk
-  * Usage: !afk [message]
-  * Description: Sets your status to afk and also allows you to set an optional message to inform other players when you might be back.
+* Usage: !afk [message]
+* Description: Sets your status to afk and also allows you to set an optional message to inform other players when you might be back.
 
 #### !unafk
-  * Usage: !unafk
-  * Description: Removes your afk status.
+* Usage: !unafk
+* Description: Removes your afk status.
 
-* !anon
-  * Usage: !anon
-  * Description: Hides your class, experience, area, and party member information from other players using the !playerinfo command.
+#### !anon
+* Usage: !anon
+* Description: Hides your class, experience, area, and party member information from other players using the !playerinfo command.
 
 #### !unanon
-  * Usage: !unanon
-  * Description: Removes your anonymous status, allowing other players to see your class, experience, area, and partymember information.
+* Usage: !unanon
+* Description: Removes your anonymous status, allowing other players to see your class, experience, area, and party member information.
 
 #### !d
   * Usage: **!d [sides]** or **!d [dice] [sides]**
@@ -33,7 +33,21 @@ Commands shown in green must either be sent via tell or targeted with the comman
 * Description: Changes the damage type done by the elemental swarm spell.  Where [elemental damage] is acid, cold, fire, elec, or sonic.
 
 #### 
-  * Description
+  * Usage: 
+  * Description: 
+
+#### 
+  * Usage: 
+  * Description: 
+
+#### 
+  * Usage: 
+  * Description: 
+
+#### 
+  * Usage: 
+  * Description: 
+
 * * *
 
   <tr>
