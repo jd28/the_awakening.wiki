@@ -6,4 +6,7 @@
 
 
 * [[Bard Spells]]
-* 
+* [[Cleric Spells]]
+* [[Paladin Spells]]
+* [[Ranger Spells]]
+* [[Sorcerer/Wizard Spells]]
