@@ -26,7 +26,7 @@
 
 **Bard Song / Curse Song**
 
-* **Additional Hit Points: **Hit Points granted in addition to those listed in the table is calculated as Charisma * 6
+* **Additional Hit Points:** Hit Points granted in addition to those listed in the table is calculated as Charisma * 6
 
 * **Impact Damage:** 1d6 per Charsima ability point of positive of damage is done on impact.  E,g.  A bard with 50 Charisma will do 50d6 of damage.
 
