@@ -8,30 +8,27 @@ Commands shown in green must either be sent via tell or targeted with the comman
   * Usage: !afk [message]
   * Description: Sets your status to afk and also allows you to set an optional message to inform other players when you might be back.
 
+* !unafk
+  * Usage: !unafk
+  * Description: Removes your afk status.
 
-<table>
-  <tr>
-    <td>Command</td>
-    <td>Description</td>
-  </tr>
-  <tr>
-    <td>!afk</td>
-  </tr>
-  <tr>
-    <td>!unafk</td>
-    <td>Removes your afk status.</td>
-  </tr>
-  <tr>
-    <td>!anon</td>
-    <td>Hides your class, experience, area, and party member information from other players using the !playerinfo command.</td>
-  </tr>
-  <tr>
-    <td>!unanon</td>
-    <td>Removes your anonymous status, allowing other players to see your class, experience, area, and partymember information.</td>
-  </tr>
+* !anon
+  * Usage: !anon
+  * Description: Hides your class, experience, area, and party member information from other players using the !playerinfo command.
+
+* !unanon
+  * Usage: !unanon
+  * Description: Removes your anonymous status, allowing other players to see your class, experience, area, and partymember information.
+
+* !d
+  * Usage: **!d [sides]** or **!d [dice] [sides]**
+  * Example: !d 100 
   <tr>
     <td>!d4</td>
     <td>Rolls a d4.</td>
+  * Usage: 
+  * Description:
+
   </tr>
   <tr>
     <td>!d6</td>
