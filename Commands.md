@@ -22,47 +22,18 @@ Commands shown in green must either be sent via tell or targeted with the comman
 
 * !d
   * Usage: **!d [sides]** or **!d [dice] [sides]**
-  * Example: !d 100 
-  <tr>
-    <td>!d4</td>
-    <td>Rolls a d4.</td>
-  * Usage: 
-  * Description:
+  * Example: **!d 100** rolls a 1d100.  **!d 2 100** rolls 2d100.
+  * Description: Rolls dice.
 
-  </tr>
-  <tr>
-    <td>!d6</td>
-    <td>Rolls a d6.</td>
-  </tr>
-  <tr>
-    <td>!d8</td>
-    <td>Rolls a d8.</td>
-  </tr>
-  <tr>
-    <td>!d10</td>
-    <td>Rolls a d10.</td>
-  </tr>
-  <tr>
-    <td>!d12</td>
-    <td>Rolls a d12.</td>
-  </tr>
-  <tr>
-    <td>!d20</td>
-    <td>Rolls a d20.</td>
-  </tr>
-  <tr>
-    <td>!d100</td>
-    <td>Rolls a d100.</td>
-  </tr>
-  <tr>
-    <td>!delete</td>
-    <td>Deletes the target character. It will ask for confirmation by repetition of the command combined with the target's public cd key, as shown in the !playerinfo command.  Upon deletion a portion of your characters XP will be deposited in your XP Bank.</td>
-  </tr>
-  <tr>
-    <td>!eleswarm</td>
-    <td>Syntax: !eleswarm <elemental damage>
-Changes the damage type done by the elemental swarm spell.  Where <elemental damage> is acid, cold, fire, elec, or sonic.</td>
-  </tr>
+* !delete
+  * Description: Deletes the target character. It will ask for confirmation by repetition of the command combined with the target's public cd key, as shown in the !playerinfo command.  Upon deletion a portion of your characters XP will be deposited in your XP Bank.
+
+* !eleswarm</td>
+  * Usage: !eleswarm [elemental damage]
+  * Description: Changes the damage type done by the elemental swarm spell.  Where [elemental damage] is acid, cold, fire, elec, or sonic.
+
+* * *
+
   <tr>
     <td>!follow</td>
     <td>Player will follow the targeted character.</td>
