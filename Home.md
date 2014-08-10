@@ -10,6 +10,14 @@ Welcome to the the_awakening wiki!
 
 * * *
 
+### SIMTools
+We use a heavily modified version of the excellent chat System created by Funkyswerve.
+* [[Emotes]]
+* [[Commands]]
+
+* * *
+
+
 ### Character Names
 * The following characters are not allowed in player names: **/**, **"**, **~**, **<**, **>**
 * Any character with **[TEST]** in their name will have access to a testing center where players can test out builds and fight a small selection of the modules foes.
