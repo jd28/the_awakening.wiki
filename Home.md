@@ -10,8 +10,8 @@
   * [[Spells]]
 * **[[Subraces & Subclasses]]**
 * **SIMTools:** We use a heavily modified version of the excellent chat System created by Funkyswerve.
-  * [[Emotes]]
-  * [[Commands]]
+  * [[Chat Emotes]]
+  * [[Chat Commands]]
 * **[[Legendary Levels]]:** The Awakening Legendary Levels were originally based on the Higher Ground Legendary Level system developed by Funkyswerve.  However, we have altered the system to the point that they are now fairly different. 
 
 * * *
