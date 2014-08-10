@@ -1,6 +1,6 @@
 ##Classes
 
-* [[Arcane Archer|arcane_archer]]
+* [[Arcane Archer|Arcane-Archer]]
 * Assassin
 * Barbarian
 * Bard
