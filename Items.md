@@ -67,14 +67,9 @@ Fire Wheel.
   </tr>
 </table>
 
-
 *Items - Critical Hit Ranges & Threats*
 
-The following changes were motivated by a desire to increase the usefulness of all weapons, such that the
-
-choice one made could be more dependent on taste rather than technicalities.
-
-
+The following changes were motivated by a desire to increase the usefulness of all weapons, such that the choice one made could be more dependent on taste rather than technicalities.
 
 <table>
   <tr>
