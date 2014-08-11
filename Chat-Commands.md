@@ -25,6 +25,16 @@ Commands shown in green must either be sent via tell or targeted with the comman
   * Example: **!d 100** rolls a 1d100.  **!d 2 100** rolls 2d100.
   * Description: Rolls dice.
 
+#### !debug
+* Usage: **!debug [option]**
+* Options:
+  * **abilities** - Debug ability scores.
+  * **resist** - Debug damage resistance
+  * **skills** - Debug skills.
+  * **soak** - Debug damage reduction.
+  * **immunities** - Debug
+* Prints some useful information about your character to the combat log.
+
 #### !delete
   * Description: Deletes the target character. It will ask for confirmation by repetition of the command combined with the target's public cd key, as shown in the !playerinfo command.  Upon deletion a portion of your characters XP will be deposited in your XP Bank.
 
@@ -77,6 +87,10 @@ Commands shown in green must either be sent via tell or targeted with the comman
 * Usage: **!opt helm hide** or **!opt helm show**
 * Description: Allows you to hide or show your helmet while equipped in the helmet slot.
 
+#### !opt noblock
+* Usage: **!opt noblock [on|off]**
+* Description: Allows you to not block on other creatures.  I.e. you can pass through them and they through you.
+
 #### !partyfix
 * Usage: **!partyfix**
 * Description: Designed to help ease the buggy NWN party bar.  Use this command and you will be removed from your party and readded in 1 second.
@@ -90,7 +104,7 @@ Commands shown in green must either be sent via tell or targeted with the comman
 * Description: Does an arranged party loot split roll, if the command giver is the party leader.
 
 #### !playerinfo
-* Usage: !playerinfo
+* Usage: **!playerinfo**
 * Description: Lists the target's Playername, CD Key, Classes, Experience, Experience Needed for Next Level, Area, and Partymembers. If used on yourself it also shows Deity, Subrace, Gold, and Gold + Inventory Value. You may hide all but your Playername and CD Key from other players by using the **!anon** command.
 
 #### !playerlist
@@ -104,6 +118,10 @@ Commands shown in green must either be sent via tell or targeted with the comman
 #### !reequip
 * Usage: 
 * Description: Unequips and reequips all items unless they are undroppable. This to help shifters who have died while shifted. If you are in combat you won't be able to reequip your armor.
+
+#### !relog
+* Usage: **!relog**
+* Description: Allows you to quickly join the server at the character screen.  After entering the command a dialog box will show, simply click the Join button and leave the password blank.
 
 #### !resetdelay
 * Usage: 
@@ -155,6 +173,14 @@ the future, feats and some other abilities will be restorable as well. It is unl
 
 #### !time2reset
 * Description: Sends the time until the next reset.
+
+#### !wallet
+* Usage: **!wallet [command]**
+* Commands:
+  * **balance** - Get your bank balance
+  * **withdraw [amount]** - Withdraws some amount of gold.
+  * **deposit [amount]** - Deposits some amount of gold.
+* Access your gold from anywhere.
 
 #### !wb
 * Usage: **!wb[color]**
