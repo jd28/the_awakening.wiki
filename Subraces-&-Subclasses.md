@@ -247,7 +247,7 @@ Subclasses allow players to modify their characters, while retaining the appeara
 * Stats: +2 Strength, +4 Wisdom
 * Feat Bonus: Blind Fight
 
-**Hunter **
+**Hunter**
 * Syntax: Hunter
 * Abilities: +4 Dexterity, +2 Wisdom
 * Feat Bonus: Keen Sense
