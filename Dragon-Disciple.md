@@ -2,6 +2,12 @@
 
 [Red Dragon Disciple on NWNWIki](http://nwn.wikia.com/wiki/Red_dragon_disciple)
 
+**Class Requirements**
+* Blooded
+* Courteous Magocracy
+* 8 ranks of Lore
+* 4 ranks of Spellcraft
+
 **Class Customizations**
 * **Level 15:** Permanent True Seeing
 * **Level 20:** +2 Str, +2 Con, +2 Cha
