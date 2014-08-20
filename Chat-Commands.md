@@ -28,12 +28,14 @@ Commands shown in green must either be sent via tell or targeted with the comman
 #### !debug
 * Usage: **!debug [option]**
 * Options:
+  * **ab** - Debug attack bonus
   * **abilities** - Debug ability scores.
+  * **ac** - Debug armor class.
   * **resist** - Debug damage resistance
   * **skills** - Debug skills.
   * **soak** - Debug damage reduction.
   * **immunities** - Debug
-* Prints some useful information about your character to the combat log.
+* Description: Prints some useful information about your character to the combat log.
 
 #### !delete
   * Description: Deletes the target character. It will ask for confirmation by repetition of the command combined with the target's public cd key, as shown in the !playerinfo command.  Upon deletion a portion of your characters XP will be deposited in your XP Bank.
