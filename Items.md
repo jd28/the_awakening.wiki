@@ -163,7 +163,7 @@ The following changes were motivated by a desire to increase the usefulness of a
   </tr>
   <tr>
     <td>Kama</td>
-    <td>19-20</td>
+    <td>18-20</td>
     <td>x2</td>
   </tr>
   <tr>
@@ -223,7 +223,7 @@ The following changes were motivated by a desire to increase the usefulness of a
   </tr>
   <tr>
     <td>Monk Guantlets</td>
-    <td>19-20</td>
+    <td>18-20</td>
     <td>x2</td>
   </tr>
   <tr>
@@ -233,7 +233,7 @@ The following changes were motivated by a desire to increase the usefulness of a
   </tr>
   <tr>
     <td>Nunchuku</td>
-    <td>19-20</td>
+    <td>18-20</td>
     <td>x2</td>
   </tr>
   <tr>
@@ -248,7 +248,7 @@ The following changes were motivated by a desire to increase the usefulness of a
   </tr>
   <tr>
     <td>Sai</td>
-    <td>19-20</td>
+    <td>18-20</td>
     <td>x2</td>
   </tr>
   <tr>
@@ -323,7 +323,7 @@ The following changes were motivated by a desire to increase the usefulness of a
   </tr>
   <tr>
     <td>Wind Fire Wheel</td>
-    <td>19-20</td>
+    <td>18-20</td>
     <td>x2</td>
   </tr>
   <tr>
