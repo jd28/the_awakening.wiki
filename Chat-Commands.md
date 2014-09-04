@@ -46,12 +46,6 @@ Commands shown in green must either be sent via tell or targeted with the comman
   * **immunities** - Debug
 * Description: Prints some useful information about your character to the combat log.
 
-#### !debut
-*Usage:
-  *!debut resist
-  *!debut soak
-* Description: Both of these allow you to see exactly what will apply in combat situations in terms of damage resistance and reduction. Shown in combat window during combat.
-
 #### !delete
   * Description: Deletes the target character. It will ask for confirmation by repetition of the command combined with the target's public cd key, as shown in the !playerinfo command.  Upon deletion a portion of your characters XP will be deposited in your XP Bank.
 
