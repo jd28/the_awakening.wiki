@@ -9,7 +9,6 @@
 * 4 ranks of Spellcraft
 
 **Class Customizations**
-* **Level 1-14:** Is the same as outlined in NWN Wiki.
 * **Level 15:** Permanent True Seeing
 * **Level 20:** +2 Str, +2 Con, +2 Cha
 * **Level 25:**
