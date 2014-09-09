@@ -7,6 +7,7 @@
 * Courteous Magocracy
 * 8 ranks of Lore
 * 4 ranks of Spellcraft
+* **An arcane caster class is no longer required.**
 
 **Class Customizations**
 * **Level 15:** Permanent True Seeing
