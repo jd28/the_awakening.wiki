@@ -1,7 +1,7 @@
 # Welcome to The Awakening wiki!
 
 ### Features
-* **Customizations:** The Awakening features many systems and modifications to enhance (mostly) the NWN experience.  The server is also quite unique in potential for future enhancements.
+* **Customizations:** The Awakening features many systems and modifications to enhance (mostly) the NWN experience.  The server is also quite unique in potential for future enhancements.  **NOTE: Unless otherwise indicated the class customizations are IN ADDITION to normal behavior.**
   * [[Abilities]]
   * [[Classes]]
   * [[Feats]]
