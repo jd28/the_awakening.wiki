@@ -46,6 +46,6 @@
 
 **Unarmed Attack: Weapon Focus, Specialization, etc:** All of the unarmed attack weapon feats now also work with creature attacks in shifter forms.
 
-**Weapon Finesse:** Katanas, Scimitars, one-handed Spears are finessable by medium sized creatures (i.e. everything but gnomes and halflings)
+**Weapon Finesse:** Any weapon that is the same size as your creature or less can finesse the weapon.  I.e. a medium sized creature (e.g, human) can finesse all medium weapons.  Large subraces (e,g. Ogre) can finesse large weapons (e.g, Great Axe).  Note that one has to relog a large subrace after creation for it to be considered large by NWN.
 
 **(Improved) Whirlwind Attack:** This feat has been changed such that it only will have an affect if used by Shadowdancers or Weapon Masters.
