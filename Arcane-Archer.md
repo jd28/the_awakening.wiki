@@ -1,5 +1,8 @@
 [Arcane Archer on NWNWiki](http://nwn.wikia.com/wiki/Arcane_archer)
 
+### Requirements
+* Both Half-elf/elf and arcane caster level requirements have been removed, everything else remains the same.
+
 ### Class Customization
 * Level 30: Enchant Arrow 16
 * Level 35: Enchant Arrow 17
