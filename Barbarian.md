@@ -1,6 +1,6 @@
 ### [[Home]] | [[Classes]]
 
-Barbarian on NWNWiki
+[Barbarian on NWNWiki](http://nwn.wikia.com/wiki/Barbarian)
 
 ### Class Customizations
 * All rage AC decreases have been removed.
