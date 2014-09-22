@@ -38,7 +38,7 @@ Commands shown in green must either be sent via tell or targeted with the comman
 * Description: Modifies your weapons base critical hit properties.  The command will first look for a weapon in your right hand, if none it will attempt to apply to your gaunts.
 
 * Notes:
-  * **This will make your weapon undroppable**!  So if you apply this to your leveling weapons you will not be able to transfer them to new toons!
+  * **Transferring the weapon will reset it to its base critical hit properties.**!
   * This command is purchased from the Wandering Spirit.
 
 #### !d
