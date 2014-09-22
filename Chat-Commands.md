@@ -39,7 +39,7 @@ Commands shown in green must either be sent via tell or targeted with the comman
 
 * Notes:
   * **This will make your weapon undroppable**!  So if you apply this to your leveling weapons you will not be able to transfer them to new toons!
-  * This command is purchased from the Wandering Spirit!
+  * This command is purchased from the Wandering Spirit.
 
 #### !d
   * Usage: **!d [sides]** or **!d [dice] [sides]**
