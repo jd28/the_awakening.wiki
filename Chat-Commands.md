@@ -27,7 +27,7 @@ Commands shown in green must either be sent via tell or targeted with the comman
   * **situations**
   * **defense**
   * **equips**
-*Description: Displays relevant information in combat window. Used mostly for debugging info.
+* Description: Displays relevant information in combat window. Used mostly for debugging info.
 
 #### !critical
 * Usage: **!critical [option]**
