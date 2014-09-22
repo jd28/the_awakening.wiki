@@ -32,9 +32,9 @@ Commands shown in green must either be sent via tell or targeted with the comman
 #### !critical
 * Usage: **!critical [option]**
   * Options:
-    * 1: Critical Threat: 18-20, Critical Multiplier: x2
-    * 2: Critical Threat: 19-20, Critical Multiplier: x3
-    * 3: Critical Threat: 20, Critical Multiplier: x4
+    * **1** - Critical Threat: 18-20, Critical Multiplier: x2
+    * **2** - Critical Threat: 19-20, Critical Multiplier: x3
+    * **3** - Critical Threat: 20, Critical Multiplier: x4
 * Description: Modifies your weapons base critical hit properties.  The command will first look for a weapon in your right hand, if none it will attempt to apply to your gaunts.
 
 * Notes:
