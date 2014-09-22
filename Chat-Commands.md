@@ -30,7 +30,7 @@ Commands shown in green must either be sent via tell or targeted with the comman
 *Description: Displays relevant information in combat window. Used mostly for debugging info.
 
 #### !critical
-*Usage: **!critical [option]**
+* Usage: **!critical [option]**
   * Options:
     * 1: Critical Threat: 18-20, Critical Multiplier: x2
     * 2: Critical Threat: 19-20, Critical Multiplier: x3
