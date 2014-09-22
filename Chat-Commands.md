@@ -21,7 +21,7 @@ Commands shown in green must either be sent via tell or targeted with the comman
 * Description: Removes your anonymous status, allowing other players to see your class, experience, area, and party member information.
 
 #### !combat
-*Usage: **!combat [option]**
+* Usage: **!combat [option]**
   * **offense**
   * **modifiers**
   * **situations**
