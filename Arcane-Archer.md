@@ -1,3 +1,5 @@
+### [[Home]] | [[Classes]]
+
 [Arcane Archer on NWNWiki](http://nwn.wikia.com/wiki/Arcane_archer)
 
 ### Requirements
