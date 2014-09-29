@@ -16,6 +16,8 @@
 
 * Epic Spell Progressions: Bards now receive a bonus spell slot to all spell levels every 4 epic levels.
 
+---
+
 **Feat Customizations**
 
 * **Artist:** In addition to granting +2 to perform and spot checks, this feat will now add +1 per two Bard level to Bard/Curse Song perform checks. Note this is a 1st level only feat.
