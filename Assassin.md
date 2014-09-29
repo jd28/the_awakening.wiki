@@ -1,3 +1,5 @@
+### [[Home]] | [[Classes]]
+
 [Assassin on NWNWiki](http://nwn.wikia.com/wiki/Assassin)
 
 ### Class Customizations
