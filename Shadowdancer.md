@@ -11,6 +11,8 @@
 * **Level 40:** Shadowdancers are able animate not only their own shadows, but also the Shadows of their friends.  The duration of the Shadow is reduced by half for Shadows of friends.
 * **Level 45:** Shadow Strike usable 2 times per day.
 
+---
+
 **Feat Customizations**
 
 * **Shadow Daze:** 1d6 + 1 per 2 Shadowdancer levels of negative damage, target must make a Will Save against a DC of 10 + Shadowdancer Level or be dazed for 2 rounds.
@@ -27,3 +29,84 @@
 * **Summon Shadow:** For Shadowdancers with the Epic Shadow Lord feat, the summon will be a clone of themselves and will last 5 minutes.
 
 * **(Improved) Whirlwind Attack:** When a Shadowdancer does a Whirlwind Attack all targets hit take 1d6 per Shadowdancer Level of Negative Damage.  Improved: two attacks will be done.
+
+---
+
+**Feats**
+  * Bonus Feat Only:
+    * Epic Shadowlord
+  * Class Granted Feat:
+    * Armor Proficiency (light) (1)
+    * Darkness (20)
+    * Darkvision (2)
+    * Defensive Awareness (2) (30)
+    * Defensive Roll (5)
+    * Epic Shadowdancer (11)
+    * Evasion (2)
+    * Hide in Plain Sight (1)
+    * Improved Evasion (10)
+    * Shadow Daze (3)
+    * Shadow Evade (4)
+    * Shadow Strike (25)
+    * Skill Mastery (15)
+    * Slippery Mind (7)
+    * Summon Shadow (3)
+    * Uncanny Dodge I (2)
+    * Uncanny Dodge II (5)
+    * Uncanny Dodge III (10)
+    * Weapon Proficiency (simple) (1)
+  * General Feat Only:
+    * Deflect Arrows
+  * General or Bonus Feat:
+    * Ambidexterity
+    * Armor Skin
+    * Blinding Speed
+    * Epic Blinding Speed
+    * Epic Dodge
+    * Epic Prowess
+    * Epic Reflexes
+    * Epic Skill Focus (Appraise)
+    * Epic Skill Focus (Bluff)
+    * Epic Skill Focus (Concentration)
+    * Epic Skill Focus (Craft Armor)
+    * Epic Skill Focus (Craft Trap)
+    * Epic Skill Focus (Craft Weapon)
+    * Epic Skill Focus (Disable Trap)
+    * Epic Skill Focus (Discipline)
+    * Epic Skill Focus (Heal)
+    * Epic Skill Focus (Hide)
+    * Epic Skill Focus (Intimidate)
+    * Epic Skill Focus (Listen)
+    * Epic Skill Focus (Lore)
+    * Epic Skill Focus (Move Silently)
+    * Epic Skill Focus (Open Lock)
+    * Epic Skill Focus (Parry)
+    * Epic Skill Focus (Persuade)
+    * Epic Skill Focus (Pick Pocket)
+    * Epic Skill Focus (Search)
+    * Epic Skill Focus (Set Trap)
+    * Epic Skill Focus (Spellcraft)
+    * Epic Skill Focus (Spot)
+    * Epic Skill Focus (Taunt)
+    * Epic Skill Focus (Tumble)
+    * Epic Skill Focus (Use Magic Device)
+    * Great Dexterity I
+    * Great Dexterity II
+    * Great Dexterity III
+    * Great Dexterity IV
+    * Great Dexterity V
+    * Great Dexterity VI
+    * Great Dexterity VII
+    * Great Dexterity VIII
+    * Great Dexterity IX
+    * Great Dexterity X
+    * Improved Two-Weapon Fighting
+    * Improved Whirlwind Attack
+    * Legendary Blinding Speed
+    * Self-Concealment I
+    * Self-Concealment II
+    * Self-Concealment III
+    * Self-Concealment IV
+    * Self-Concealment V
+    * Superior Initiative
+    * Two-Weapon Fighting
