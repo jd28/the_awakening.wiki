@@ -8,6 +8,8 @@
 
 * Spells will continue to be tweaked until reasonable balance.
 
+---
+
 **Class Customizations**
 
 * Legendary DC Bonus: Every four levels over 40 Bards receive a +1 to their spell DCs to a maximum of +5.
@@ -25,6 +27,8 @@
 * **Lingering Song:** Lingering Song is now calculated *before* Lasting Inspiration.
 
 * **Auto Still Spell:** Bards able to cast 6th level spells are able to take the Auto Still Spell feats in Legendary Levels, if they meet the requirements.
+
+---
 
 **Bard Song / Curse Song**
 
@@ -527,6 +531,7 @@
   </tr>
 </table>
 
+---
 
 **Legendary Bard Song / Curse Song**
 
@@ -568,3 +573,136 @@
     <td>Lesser Spell Breach</td>
   </tr>
 </table>
+
+---
+
+**Feats***
+  * Class Granted Feat:
+    * Armor Proficiency (light) (1)
+    * Armor Proficiency (medium) (1)
+    * Bard Song (1)
+    * Bardic Knowledge (1)
+    * Brew Potion (3)
+    * Craft Wand (5)
+    * Epic Bard (21)
+    * Mount Actions (1)
+    * Scribe Scroll (1)
+    * Shield Proficiency (1)
+    * Weapon Proficiency (simple) (1)
+  * General or Bonus Feat:
+    * Ambidexterity
+    * Arcane Defense (Abjuration)
+    * Arcane Defense (Conjuration)
+    * Arcane Defense (Divination)
+    * Arcane Defense (Enchantment)
+    * Arcane Defense (Evocation)
+    * Arcane Defense (Illusion)
+    * Arcane Defense (Necromancy)
+    * Arcane Defense (Transmutation)
+    * Armor Skin
+    * Artist
+    * Automatic Quicken Spell I
+    * Automatic Quicken Spell II
+    * Automatic Quicken Spell III
+    * Automatic Silent Spell I
+    * Automatic Silent Spell II
+    * Automatic Silent Spell III
+    * Automatic Still Spell I
+    * Automatic Still Spell II
+    * Automatic Still Spell III
+    * Blind-Fight
+    * Blinding Speed
+    * Called Shot
+    * Cleave
+    * Curse Song
+    * Deflect Arrows
+    * Disarm
+    * Dodge
+    * Epic Blinding Speed
+    * Epic Prowess
+    * Epic Skill Focus (Appraise)
+    * Epic Skill Focus (Bluff)
+    * Epic Skill Focus (Concentration)
+    * Epic Skill Focus (Craft Armor)
+    * Epic Skill Focus (Craft Trap)
+    * Epic Skill Focus (Craft Weapon)
+    * Epic Skill Focus (Disable Trap)
+    * Epic Skill Focus (Discipline)
+    * Epic Skill Focus (Heal)
+    * Epic Skill Focus (Hide)
+    * Epic Skill Focus (Intimidate)
+    * Epic Skill Focus (Listen)
+    * Epic Skill Focus (Lore)
+    * Epic Skill Focus (Move Silently)
+    * Epic Skill Focus (Open Lock)
+    * Epic Skill Focus (Parry)
+    * Epic Skill Focus (Perform)
+    * Epic Skill Focus (Persuade)
+    * Epic Skill Focus (Pick Pocket)
+    * Epic Skill Focus (Search)
+    * Epic Skill Focus (Set Trap)
+    * Epic Skill Focus (Spellcraft)
+    * Epic Skill Focus (Spot)
+    * Epic Skill Focus (Taunt)
+    * Epic Skill Focus (Tumble)
+    * Epic Skill Focus (Use Magic Device)
+    * Epic Spell Focus (Abjuration)
+    * Epic Spell Focus (Conjuration)
+    * Epic Spell Focus (Divination)
+    * Epic Spell Focus (Enchantment)
+    * Epic Spell Focus (Evocation)
+    * Epic Spell Focus (Illusion)
+    * Epic Spell Focus (Necromancy)
+    * Epic Spell Focus (Transmutation)
+    * Epic Spell Penetration
+    * Epic Will
+    * Expertise
+    * Extra Music
+    * Great Charisma I
+    * Great Charisma II
+    * Great Charisma III
+    * Great Charisma IV
+    * Great Charisma V
+    * Great Charisma VI
+    * Great Charisma VII
+    * Great Charisma VIII
+    * Great Charisma IX
+    * Great Charisma X
+    * Great Dexterity I
+    * Great Dexterity II
+    * Great Dexterity III
+    * Great Dexterity IV
+    * Great Dexterity V
+    * Great Dexterity VI
+    * Great Dexterity VII
+    * Great Dexterity VIII
+    * Great Dexterity IX
+    * Great Dexterity X
+    * Greater Spell Focus (Abjuration)
+    * Greater Spell Focus (Conjuration)
+    * Greater Spell Focus (Divination)
+    * Greater Spell Focus (Enchantment)
+    * Greater Spell Focus (Evocation)
+    * Greater Spell Focus (Illusion)
+    * Greater Spell Focus (Necromancy)
+    * Greater Spell Focus (Transmutation)
+    * Greater Spell Penetration
+    * Improved Combat Casting
+    * Improved Two-Weapon Fighting
+    * Lasting Inspiration
+    * Legendary Blinding Speed
+    * Lingering Song
+    * Mobility
+    * Quicken Spell
+    * Skill Focus (Perform)
+    * Skill Focus (Use Magic Device)
+    * Spell Focus (Abjuration)
+    * Spell Focus (Conjuration)
+    * Spell Focus (Divination)
+    * Spell Focus (Enchantment)
+    * Spell Focus (Evocation)
+    * Spell Focus (Illusion)
+    * Spell Focus (Necromancy)
+    * Spell Focus (Transmutation)
+    * Spring Attack
+    * Two-Weapon Fighting
