@@ -20,6 +20,8 @@
 
 * **Level 45:** Greater Smiting
 
+------
+
 **Feat Customizations**
 
 * **Bull's Strength:** In addition to strength buff, caster receives +1ab per 6 Blackguard levels to a maximum of +8.
@@ -35,6 +37,8 @@
 * **Smite Good:** In addition to the damage dealt, the target will receive a 10% vulnerability to negative damage for 5 rounds.
 
 * **Greater Smiting:** PERHAPS change?
+
+------
 
 **Feats**
   * Class Granted Feat:
