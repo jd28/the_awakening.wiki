@@ -191,6 +191,16 @@
     * Greater Spell Focus (Illusion)
     * Greater Spell Focus (Necromancy)
     * Greater Spell Focus (Transmutation)
+    * Great Strength I
+    * Great Strength II
+    * Great Strength III
+    * Great Strength IV
+    * Great Strength V
+    * Great Strength VI
+    * Great Strength VII
+    * Great Strength VIII
+    * Great Strength IX
+    * Great Strength X
     * Improved Combat Casting
     * Improved Critical (whip)
     * Improved Disarm
