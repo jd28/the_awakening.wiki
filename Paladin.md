@@ -162,6 +162,16 @@
     * Epic Weapon Focus (whip)
     * Expertise
     * Extra Turning
+    * Great Charisma I
+    * Great Charisma II
+    * Great Charisma III
+    * Great Charisma IV
+    * Great Charisma V
+    * Great Charisma VI
+    * Great Charisma VII
+    * Great Charisma VIII
+    * Great Charisma IX
+    * Great Charisma X
     * Great Cleave
     * Great Smiting I
     * Great Smiting II
