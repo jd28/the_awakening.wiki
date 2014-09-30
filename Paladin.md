@@ -183,14 +183,6 @@
     * Great Smiting VIII
     * Great Smiting IX
     * Great Smiting X
-    * Greater Spell Focus (Abjuration)
-    * Greater Spell Focus (Conjuration)
-    * Greater Spell Focus (Divination)
-    * Greater Spell Focus (Enchantment)
-    * Greater Spell Focus (Evocation)
-    * Greater Spell Focus (Illusion)
-    * Greater Spell Focus (Necromancy)
-    * Greater Spell Focus (Transmutation)
     * Great Strength I
     * Great Strength II
     * Great Strength III
@@ -201,6 +193,14 @@
     * Great Strength VIII
     * Great Strength IX
     * Great Strength X
+    * Greater Spell Focus (Abjuration)
+    * Greater Spell Focus (Conjuration)
+    * Greater Spell Focus (Divination)
+    * Greater Spell Focus (Enchantment)
+    * Greater Spell Focus (Evocation)
+    * Greater Spell Focus (Illusion)
+    * Greater Spell Focus (Necromancy)
+    * Greater Spell Focus (Transmutation)
     * Improved Combat Casting
     * Improved Critical (whip)
     * Improved Disarm
