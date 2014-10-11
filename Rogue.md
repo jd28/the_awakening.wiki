@@ -8,13 +8,13 @@
 ---
 
 **Class Customizations:**
-* **Level 45:** At level 45 Rogues are able to use stealth twice per day which casts a Sanctuary effect on themselves.  DC: 10 + Hide Skill / 2 (Max 70).  Duration: Hide Skill / 3 in Seconds (Max: 40 Seconds).  If the Rogues does not have Hide in Plain Sight, they will be unable to use this ability when in the visibility of enemies.  SOMETHING about being flagged and requiring a certain % of spawns in an area to be cleared.
+* **Level 45:** At level 45 Rogues are able to use stealth twice per day which casts a Sanctuary effect on themselves.  DC: 10 + Hide Skill / 2 (Max 70).  Duration: Hide Skill / 3 in Seconds (Max: 40 Seconds).  If the Rogues does not have Hide in Plain Sight, they will be unable to use this ability when in the visibility of enemies.
 
 ---
 
 **Feat Customizations**
-* **Crippling Strike:** At 30 levels of Rogue crit range is increased by 1. At 35 levels of rogue also gains a percentage chance of their critical multiplier being increased on any critical hit calculated as 10 + rogue level (maximum, of course, is 70%).  For either of these to work they must be wearing light armor or robes, and using a light weapon, a morningstar, a crossbow, or a sling. Neither stacks with WM, nor with Overwhelming Critical and Dev Critical.
-* **Opportunist:** At 25 levels of Rogue, they add their intelligence modifier to their attack roll. For every five levels above 20 (with a cap at 40) Rogues are able to use +1 from their Int modifier At 30 levels, they gain an additional point. Thus the max for a pure rogue would be +5. For this to work they must be wearing light armor or robes, and using a weapon that is at least one size smaller than they are (examples: halflings only get the bonus with tiny weapons, humans with small and tiny, ogres with medium and small), a morningstar, a crossbow, or a sling. This does not count against the +20 ab cap.
+* **Crippling Strike:** At 30 levels of Rogue crit range is increased by 1. At 35 levels of rogue also gains +1 to their critical hit multiplier.  To use this the rogue must be using a simple weapon. **These do not stack with Overwhelming Critical and Devastating Critical.**
+* **Opportunist:** At 25 levels of Rogue, they add their intelligence modifier to their attack roll. For every five levels above 20 (with a cap at 40) Rogues are able to use +1 from their Int modifier At 30 levels, they gain an additional point. Thus the max for a pure rogue would be +5. This does not count against the +20 ab cap.
     * 25th Level: +1
     * 30th Level: +3
     * 35th Level: +4
