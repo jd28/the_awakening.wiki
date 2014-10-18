@@ -13,7 +13,7 @@
 ---
 
 **Feat Customizations**
-* **Crippling Strike:** At 30 levels of Rogue crit range is increased by 1. At 35 levels of rogue also gains +1 to their critical hit multiplier.  To use this the rogue must be using a simple weapon. **These do not stack with Overwhelming Critical and Devastating Critical.**
+* **Crippling Strike:** At 30 levels of Rogue crit range is increased by 1. At 35 levels of rogue also gains +1 to their critical hit multiplier.  To use this the rogue must be using a simple weapon. **Multiplier does not stack with Devastating Critical.**  **Range does not stack with Overwhelming Critical or WM**
 * **Opportunist:** At 25 levels of Rogue, they add their intelligence modifier to their attack roll. For every five levels above 20 (with a cap at 40) Rogues are able to use +1 from their Int modifier At 30 levels, they gain an additional point. Thus the max for a pure rogue would be +5. This does not count against the +20 ab cap.
     * 25th Level: +1
     * 30th Level: +3
