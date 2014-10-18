@@ -7,7 +7,8 @@
 **1st level spells**
 * Bane
 * **Bless:** All allies within the area of effect gain a +1 bonus to attack rolls and a +1 bonus on all saves.
-* **Divine favor**: The caster gains a +1 bonus to attack and weapon damage rolls for every three caster levels (at least +1, to a maximum of +5). The damage granted is magical and unresistable.  The duration is 1 turn (60 seconds).
+* **Divine favor**: Enchantment
+    * The caster gains a +1 bonus to attack and weapon damage rolls for every three caster levels (at least +1, to a maximum of +6). The duration is 1 round per caster level.
 * Doom
 * **Endure elements:** This spell no longer stacks with other elemental resistance spells.  Provides resistance 20/- against all elemental forms of damage. After absorbing 40 points of any single damage type, the spell collapses.
 * **Entropic Shield:** Concealment versus ranged attacks increased to 40%.
