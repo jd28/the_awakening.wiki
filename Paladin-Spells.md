@@ -5,7 +5,7 @@
 * **Bless Weapon:** Now works on all melee weapons including Monk gloves and creature attacks (for shifted forms).
 * **Deafening Clang:** Now works on all melee weapons including Monk gloves and creature attacks (for shifted forms).
 * **Divine favor**: Enchantment
-    * The caster gains a +1 bonus to attack and weapon damage rolls for every three caster levels (at least +1, to a maximum of +5). The damage granted is magical and unresistable.  The duration is 1 turn (60 seconds).
+    * The caster gains a +1 bonus to attack and weapon damage rolls for every three caster levels (at least +1, to a maximum of +6). The duration is 1 round per caster level.
 * **Endure elements:** Provides resistance 10/- against all elemental forms of damage. After absorbing 20 points of any single damage type, the spell collapses.
 * **Magic Weapon:** Now works on all melee weapons including Monk gloves and creature attacks (for shifted forms).
 * **Resistance:** Grants the target creature a +1 bonus to all saving throws for 1 round per caster level.
