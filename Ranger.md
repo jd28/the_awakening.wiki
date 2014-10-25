@@ -3,7 +3,7 @@
 [Ranger on NWNWiki](http://nwn.wikia.com/wiki/Ranger)
 
 **Class Customizations**
-* Rangers wearing light armor and using a weapon that can be dual-wielded add their wisdom modifier to their armor class similar to Monk AC.  This bonus is limited by Ranger level / 2.
+* Rangers wearing light armor add their wisdom modifier to their armor class similar to Monk AC.  This bonus is limited by Ranger level / 2.
 * **Level 9:** Evasion
 * **Level 17:** Rangers receive Hide in Plain Sight.
 * **Level 35:** Rangers with 30 base skill points of animal empathy replace their animal companion with a clone of themselves.  The animal companion's name and appearance are retained.
