@@ -12,7 +12,6 @@
     * Ninja are unable to equip shields.
   * **Bonus**:
     * Ninja are able to add their Intelligence modifier to their AC.  Does not stack with Monk Wisdom AC!
-    * +1 per 6 Assassin levels is add to your initiative.
 * **Level 30**: Darkness 3 Uses per Day.
 * **Level 35**: At level 35 Assassin’s are able to use stealth twice per day which casts a Sanctuary effect on themselves.  DC: 10 + Move Silently Skill / 2 (Max 70).  Duration: Move Silently Skill / 3 in Seconds (Max: 40 Seconds).  If the Assassin does not have Hide in Plain Sight, they will be unable to use this ability when in the visibility of enemies.  The area will become flagged and a percentage of the areas encounters will have to be exhausted (i.e. monsters spawned and killed) to proceed.
 * **Level 40**: Darkness 4 Uses per Day.
