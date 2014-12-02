@@ -2,7 +2,8 @@
 
 **How to Use:** During race selection select your base race, then click the subrace box and type in EXACTLY the name as it is in the **syntax** prompt below.
 
-**Future Directions:** More subraces can and will be added depending on player interest.
+**Notes:**
+* _The special subrace items have been removed.  They are listed here for those who've previously created characters that have them._
 
 ### Subraces
 
