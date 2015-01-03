@@ -5,7 +5,7 @@
 * Date: 2015-01-03
 * Status: Draft
 
-Rationale:
+**Rationale:**
 
 The extension of levels to 60 plus a number of customizations have created a large AC gap.  So large that any attempt compensate via mob AB either leaves high-end AC totally untouchable and/or low-end AC murdered.  This is an attempt to come to a fair middle ground, it is **NOT** designed to destroy everyone or high-end AC builds.
 
