@@ -61,4 +61,4 @@ basis.  That is to say, we do whats fun for players.  If players find a minimum 
 * Your PC has AC of 110, is using concealment vs a boss with 90AC with blindfight: the chance of being hit on the first attack would be 30%.  If your PC had 0-90 AC your chance of being hit on the first attack would be limited to 60%.
 
 **Wild Ideas**, crazy off the top of the head ideas to make this more fun.  May add more later:
-* Dwarven Defender in defensive stance could increase their maximum chance of being hit.  So, say, a boss as 1 million AB, they could ensure that their max hit % was 70% and thus 52.5 after conceal and blind-fight.
+* Dwarven Defender in defensive stance could decrease their maximum chance of being hit.  So, say, a boss as 1 million AB, they could ensure that their max hit % was 70% instead of 80% and thus 52.5 after conceal and blind-fight on the first (and following attacks).
