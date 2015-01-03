@@ -5,6 +5,16 @@
 * Date: 2015-01-03
 * Status: Draft
 
+Rationale:
+
+The extension of levels to 60 plus a number of customizations have created a large AC gap.  So large that any attempt compensate via mob AB either leaves high-end AC totally untouchable and/or low-end AC murdered.  This is an attempt to come to a fair middle ground, it is **NOT** designed to destroy everyone or high-end AC builds.
+
+**Notes:**
+* The need to re-balance creature AB's and AC's module wide will most likely be necessary.
+* PC's needn't have the same AC-AB range as NPC's.  In fact, this could be determined on a creature by creature
+basis.
+* The 1d20 dice roll would no longer play a part in the attack roll.  However it still would for determining critical hits.
+
 Attack Table:
 
 | AC - AB | Chance to Hit  | 50% Conceal | 50% Conceal with Blindfight |
@@ -40,3 +50,9 @@ Attack Table:
 | 2	     |   76.0%	| 38.0%	| 57.0% |
 | 1	     |   78.0%	| 39.0%	| 58.5% |
 | <= 0	 |   80.0%	| 40.0%	| 60.0% |
+
+Examples, I will add more examples later...:
+* Your PC has AC of 110, is using concealment vs a boss with 90AC with blindfight: the chance of being hit would be 30%.  If your PC had 0-90 AC your chance of being hit would be limited to 60%.
+
+Wild Ideas, crazy off the top of the head ideas to make this more fun.:
+* Dwarven Defender in defensive stance could increase their maximum chance of being hit.  So, say, a boss as 1 million AB, they could ensure that their max hit % was 70% and thus 52.5 after conceal and blind-fight.
