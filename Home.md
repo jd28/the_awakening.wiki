@@ -14,6 +14,8 @@
   * [[Chat Commands]]
 * **[[Legendary Levels]]:** The Awakening Legendary Levels were originally based on the Higher Ground Legendary Level system developed by Funkyswerve.  However, we have altered the system to the point that they are now fairly different. 
 
+* **[[Awakening Improvement Proposals]]:** See what's being discussed for the future.
+
 * * *
 
 ### Character Names
