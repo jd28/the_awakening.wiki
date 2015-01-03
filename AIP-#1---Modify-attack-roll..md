@@ -16,11 +16,11 @@ The extension of levels to 60 plus a number of customizations have created a lar
 **Notes:**
 * The need to re-balance creature AB's and AC's module wide will most likely be necessary.
 * PC's needn't have the same AC-AB range as NPC's.  In fact, this could be determined on a creature by creature
-basis.
+basis.  That is to say, we do whats fun for players.
 * The 1d20 dice roll would no longer play a part in the attack roll.
 * Critical Hit determination would remain unchanged.
 
-Attack Table:
+**Attack Table:**
 
 | AC - AB | Chance to Hit  | 50% Conceal | 50% Conceal with Blindfight |
 | :-----: | :------------: | :---------: | :-------------------------: |
