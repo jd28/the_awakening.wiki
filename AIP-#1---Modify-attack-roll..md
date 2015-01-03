@@ -19,6 +19,7 @@ The extension of levels to 60 plus a number of customizations have created a lar
 basis.  That is to say, we do whats fun for players.  If players find a minimum chance to hit first attack is 40% for all players, that would be fine to me.
 * The 1d20 dice roll would no longer play a part in the attack roll.
 * Critical Hit determination would remain unchanged.
+* Attack iteration penalties still exist, so the 2nd attack would be -5/-3, etc.
 
 **Attack Table:** (First Attack)
 
