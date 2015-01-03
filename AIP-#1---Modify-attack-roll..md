@@ -6,6 +6,7 @@
 * Status: Draft
 
 Attack Table:
+
 | AC - AB | Chance to Hit  | 50% Conceal | 50% Conceal with Blindfight |
 | :-----: | :------------: | :---------: | :-------------------------: |
 | >=30    |      20%       |    10%      | 15%                         |
