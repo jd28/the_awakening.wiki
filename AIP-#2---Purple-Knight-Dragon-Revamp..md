@@ -37,16 +37,16 @@ Feat Customizations:
 
 **Virtue**: duration : 1 turn per 1 PDK (Attainable at 40th level):
 
-Base Strength of 40: All allies near the PDK receive and extra 2d12 sonic damage and 2d12 mass critical
+**Base Strength of 40**: All allies near the PDK receive and extra 2d12 sonic damage and 2d12 mass critical
 
-Base Dexterity of 40: All allies near the PDK receive 65% concealment.
+**Base Dexterity of 40**: All allies near the PDK receive 65% concealment.
 
-Base Constitution of 40: All allies near the PDK receive a 10% immunity to physicals and elementals. This stacks will all other forms of damage Immunity
+**Base Constitution of 40**: All allies near the PDK receive a 10% immunity to physicals and elementals. This stacks will all other forms of damage Immunity
 
 (Alternatively, make it 10% physical immunities and give PDK level * 10 Extra healabe HP like barb rage)
 
-Base Intelligence of 40: All allies near the PDK receive 25% spell power increase.
+**Base Intelligence of 40**: All allies near the PDK receive 25% spell power increase.
 
-Base Wisdom of 40: All allies near the PDK receive a spell resistance of 10 + PDK levels.
+**Base Wisdom of 40**: All allies near the PDK receive a spell resistance of 10 + PDK levels.
 
-Base Charisma of 40: All allies near the PDK receive +1 to all armor class.
+**Base Charisma of 40**: All allies near the PDK receive +1 to all armor class.
