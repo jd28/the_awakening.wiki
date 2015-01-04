@@ -1,14 +1,14 @@
-Level 1: Fear
-Level 3: Final Stand
-Level 5: Heroic Shield*, Sacred Right*
-Level 7: Inspire Courage*
-Level 10: Oath of Wrath
-Level 13: Valiance
-Level 15: Pious Demand
-Level 17: Bonus Feat
-Level 20: Vengeance
-Level 25: Rallying Cry
-Level 40: Virtue
+**Level 1**: Fear
+**Level 3**: Final Stand
+**Level 5**: Heroic Shield*, Sacred Right*
+**Level 7**: Inspire Courage*
+**Level 10**: Oath of Wrath
+**Level 13**: Valiance
+**Level 15**: Pious Demand
+**Level 17**: Bonus Feat
+**Level 20**: Vengeance
+**Level 25**: Rallying Cry
+**Level 40**: Virtue
 
 *: Maybe these can be just 1 button thing.
 
