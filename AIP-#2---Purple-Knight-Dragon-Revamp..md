@@ -4,19 +4,15 @@ Level 5: Heroic Shield*, Sacred Right*
 Level 7: Inspire Courage*
 Level 10: Oath of Wrath
 Level 13: Valiance
-Level 14: Bonus Feat,
 Level 15: Pious Demand
 Level 17: Bonus Feat
-Level 20: Vengeance, Bonus Feat
-Level 23: Bonus Feat
+Level 20: Vengeance
 Level 25: Rallying Cry
-Level 26: Bonus Feat
-Level 29: Bonus Feat
 Level 40: Virtue
-Feat Customizations:
 
 *: Maybe these can be just 1 button thing.
 
+Feat Customizations:
 
 Fear: The enemies Spell casters are targeted by a fear and suffer a spell failure of 15% per 10 PDK levels. (To a maximum of 75%). Duration: 1 round per 2 PDK levels.
 
