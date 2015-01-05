@@ -38,7 +38,7 @@ Add some new feats that mirror LBS for strength based characters.
 * Duration: 180 seconds.
 * Uses per day: 3
 * Specifics:
-  * +1 Extra Attacks / Round
+  * +2 Extra Attacks / Round
   * +5 Universal Saves
   * +30 Regeneration / Round
   * 10% immunity to all damage types.
