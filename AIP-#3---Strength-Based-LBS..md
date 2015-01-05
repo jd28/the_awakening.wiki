@@ -2,7 +2,7 @@
 
 #### Strength Based LBS
 Author: leo<br>
-Date: 2015-01-03<br>
+Date: 2015-01-05<br>
 Status: Draft<br>
 Discussion: http://theawakening1.freeforums.org/str-based-toons-aip-3-t2523.html<br>
 
