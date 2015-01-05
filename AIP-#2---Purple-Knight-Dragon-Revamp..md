@@ -1,3 +1,14 @@
+Author: tonoplast
+Date: 2015-01-04
+Status: Draft
+Rationale:
+
+Some of current PDK abilities are not working properly, and some are not very useful on the mod. Duration of the abilities is the major concern, as it only lasts a minute or two for level 40 PDK, and it requires change. 
+
+Stated Goals:
+
+Change would allow players to explore more into PDK builds, as there is hardly any PDKs around.
+
 **Level 1**: Fear  
 **Level 3**: Final Stand  
 **Level 5**: Heroic Shield*, Sacred Right*  
