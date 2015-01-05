@@ -1,3 +1,5 @@
+### [[Home]] | [[Awakening Improvement Proposals]]
+
 Author: tonoplast   
 Date: 2015-01-04   
 Status: Draft   
