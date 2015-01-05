@@ -1,7 +1,8 @@
-Author: tonoplast
-Date: 2015-01-04
-Status: Draft
-Rationale:
+Author: tonoplast   
+Date: 2015-01-04   
+Status: Draft   
+
+Rationale: 
 
 Some of current PDK abilities are not working properly, and some are not very useful on the mod. Duration of the abilities is the major concern, as it only lasts a minute or two for level 40 PDK, and it requires change. 
 
