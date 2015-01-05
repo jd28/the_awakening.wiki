@@ -1,16 +1,15 @@
 ### [[Home]] | [[Awakening Improvement Proposals]]
 
 #### Strength Based LBS
-* Author: leo
-* Date: 2015-01-03
-* Status: Draft
-* Discussion: http://theawakening1.freeforums.org/str-based-toons-aip-3-t2523.html
+Author: leo<br>
+Date: 2015-01-03<br>
+Status: Draft<br>
+Discussion: http://theawakening1.freeforums.org/str-based-toons-aip-3-t2523.html<br>
 
-* Rationale:
-
+##### Rationale:
 Add some new feats that mirror LBS for strength based characters. 
 
-* Proposed Feats:
+##### Proposed Feats:
 
 **Merciless Assault:**
 * Requirement: 25 Strength
