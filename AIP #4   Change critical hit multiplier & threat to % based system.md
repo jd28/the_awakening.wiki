@@ -46,7 +46,7 @@ Note that a weapons critical hit range is 21 minus Threat.  I.e. a Crit Range fo
 |    ...    |        ...                  |
  
 **Notes:**
-* This does not change the value of critical multipliers.  It DOES chance the overall statistical distribution of critical hit damage.
+* This does not change the value of critical multipliers.  It DOES change the overall statistical distribution of critical hit damage.
 * Unable to be displayed on character sheet.
 
 **Examples:** These are all basically impossible now.
