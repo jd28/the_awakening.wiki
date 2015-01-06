@@ -19,7 +19,7 @@ Add some new feats that mirror LBS for strength based characters.
 * Requirement: 25 Strength
 * Duration: 60 seconds.
 * Specifics:
-  * +4 Universal Saves
+  * 1 hitpoint / level
   * +10 Regeneration / Round
   * 5% immunity to all damage types.
 
@@ -29,7 +29,7 @@ Add some new feats that mirror LBS for strength based characters.
 * Uses per day: 2
 * Specifics:
   * +1 Extra Attacks / Round
-  * +5 Universal Saves
+  * 2 hitpoint / level
   * +20 Regeneration / Round
   * 5% immunity to all damage types.
 
@@ -39,7 +39,7 @@ Add some new feats that mirror LBS for strength based characters.
 * Uses per day: 3
 * Specifics:
   * +2 Extra Attacks / Round
-  * +5 Universal Saves
+  * 5 hitpoint / level
   * +30 Regeneration / Round
   * 10% immunity to all damage types.
 
