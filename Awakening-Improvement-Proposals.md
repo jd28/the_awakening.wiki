@@ -4,3 +4,4 @@
 * [[AIP #1 - Modify attack roll.]]
 * [[AIP #2 - Purple Knight Dragon Revamp.]]
 * [[AIP #3 - Strength Based LBS.]]
+* [[AIP #4 - Change critical hit multiplier to % based system]]
