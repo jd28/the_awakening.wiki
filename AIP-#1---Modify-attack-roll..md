@@ -61,14 +61,14 @@ basis.  That is to say, we do whats fun for players.  If players find a minimum 
 
 In the hit chance column, which is the % chance that the monster will hit you, the number in parenthesis are the current system.  Note all these are PRE-concealment.
 
-| Your AC | Your Friend's AC | The monsters AB | Your % hit chance | Your Friend's % hit chance|
-| :-----: | :--------------: | :-------------: | :---------------: | :-------------: |
-|    70   |       110        |       80        |     80% (95%)     |     20% (5%)    |
-|    75   |       110        |       80        |     70% (95%)     |     20% (5%)    |
-|    80   |       110        |       80        |     60% (95%)     |     20% (5%)    |
-|    90   |       110        |       80        |     40% (50%)     |     20% (5%)    |
-|    90   |       100        |       90        |     60% (50%)     |     40% (50%)   |
-|    70   |       100        |       90        |     80% (95%)     |     40% (50%)   |
+| Example | Your AC | Your Friend's AC | The monsters AB | Your % hit chance | Your Friend's % hit chance|
+| :-----: | :-----: | :--------------: | :-------------: | :---------------: | :-------------: |
+|    #1   |    70   |       110        |       80        |     80% (95%)     |     20% (5%)    |
+|    #2   |    75   |       110        |       80        |     70% (95%)     |     20% (5%)    |
+|    #3   |    80   |       110        |       80        |     60% (95%)     |     20% (5%)    |
+|    #4   |    90   |       110        |       80        |     40% (50%)     |     20% (5%)    |
+|    #5   |    90   |       100        |       90        |     60% (50%)     |     40% (50%)   |
+|    #6   |    70   |       100        |       90        |     80% (95%)     |     40% (50%)   |
 
 **Wild Ideas**, crazy off the top of the head ideas to make this more fun.  May add more later:
 * Dwarven Defender in defensive stance could decrease their maximum chance of being hit.  So, say, a boss as 1 million AB, they could ensure that their max hit % was 70% instead of 80% and thus 52.5 after conceal and blind-fight on the first (and following attacks).
