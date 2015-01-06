@@ -67,7 +67,7 @@ In the hit chance column, which is the % chance that the monster will hit you, t
 |    #2   |    75   |       110        |       80        |     70% (95%)     |     20% (5%)    |
 |    #3   |    80   |       110        |       80        |     60% (95%)     |     20% (5%)    |
 |    #4   |    90   |       110        |       80        |     40% (50%)     |     20% (5%)    |
-|    #5   |    90   |       100        |       90        |     60% (50%)     |     40% (50%)   |
+|    #5   |    90   |       100        |       90        |     60% (95%)     |     40% (50%)   |
 |    #6   |    70   |       100        |       90        |     80% (95%)     |     40% (50%)   |
 
 **Wild Ideas**, crazy off the top of the head ideas to make this more fun.  May add more later:
