@@ -14,7 +14,8 @@ The same is true of critical hit threats.  Each increase in critical hit threat 
 **Stated Goals:**
 * No one loses any critical hit damage output.
 
-**Proposed Critical Hit Percentages**
+**Critical Hit Percentages Conversion Table**
+
 | Multiplier | Critical Hit % Damage Bonus |
 | :--------: | :-------------------------: |
 |    x1      |        100%                 |
@@ -26,7 +27,7 @@ The same is true of critical hit threats.  Each increase in critical hit threat 
 |    x7      |        700%                 |
 |    ...     |        ...                  |
 
-**Proposed Critical Threat Percentages**
+**Critical Threat Percentages  Conversion Table**
 
 Note that a weapons critical hit range is 21 minus Threat.  I.e. a Crit Range for a weapon with a Crit Threat of 3 is 18-20.
 
