@@ -1,9 +1,9 @@
 ### [[Home]] | [[Awakening Improvement Proposals]]
 
 ### Change critical hit multiplier/threat to % based system
-Author: leo
-Date: 2015-01-06
-Status: Draft
+Author: leo<br>
+Date: 2015-01-06<br>
+Status: Draft<br>
 
 **Rationale:**
 
