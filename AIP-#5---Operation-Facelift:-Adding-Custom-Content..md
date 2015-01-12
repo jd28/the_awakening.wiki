@@ -1,0 +1,23 @@
+Author: Leo<br>
+Status: Draft<br>
+Date: 1/12/2015<br>
+
+### Heads
+* [TheBarbarian NWN Heads](http://neverwintervault.org/project/nwn1/images/texture/thebarbarian-nwn-heads) - This overrides most heads.
+* [PC Animal and Monster Heads](http://neverwintervault.org/project/nwn1/model/pc-animal-and-monster-heads)
+* [Oriental Heads](http://neverwintervault.org/project/nwn1/hakpak/original-hakpak/oriental-heads)
+* [Githyanki Heads](http://neverwintervault.org/project/nwn1/hakpak/original-hakpak/githyanki-heads)
+* [Ardan Nights Orc Heads](http://neverwintervault.org/project/nwn1/hakpak/original-hakpak/ardan-nights-orc-heads)
+* [More asian heads](http://neverwintervault.org/project/nwn1/model/more-asian-heads)
+* [http://neverwintervault.org/project/nwn1/hakpak/original-hakpak/kotor-heads](KotoR Heads)
+
+### Models
+
+### Clothes
+
+### Tilesets
+
+### VFX
+* [Community VFX Project](http://neverwintervault.org/project/nwn1/hakpak/community-vfx-project)
+* [VFX Quivers & Arrows](http://neverwintervault.org/project/nwn1/hakpak/original-hakpak/vfx-quivers-arrows)
+* [Aligned Head Visual Effects](http://neverwintervault.org/project/nwn1/hakpak/original-hakpak/aligned-head-visual-effects)
