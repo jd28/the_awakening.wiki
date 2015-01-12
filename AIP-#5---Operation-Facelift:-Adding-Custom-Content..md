@@ -15,6 +15,8 @@ Date: 1/12/2015<br>
 
 ### Clothes
 
+### Placeables
+
 ### Tilesets
 
 ### VFX
