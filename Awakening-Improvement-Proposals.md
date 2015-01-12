@@ -5,3 +5,4 @@
 * [[AIP #2 - Purple Knight Dragon Revamp.]]
 * [[AIP #3 - Strength Based LBS.]] - *Accepted and Implemented.*
 * [[AIP #4 - Change critical hit multiplier & threat to % based system]]
+* [[AIP #5 - Operation Facelift: Adding Custom Content.]]
