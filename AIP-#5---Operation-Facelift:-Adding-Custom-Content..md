@@ -9,7 +9,7 @@ Date: 1/12/2015<br>
 * [Githyanki Heads](http://neverwintervault.org/project/nwn1/hakpak/original-hakpak/githyanki-heads)
 * [Ardan Nights Orc Heads](http://neverwintervault.org/project/nwn1/hakpak/original-hakpak/ardan-nights-orc-heads)
 * [More asian heads](http://neverwintervault.org/project/nwn1/model/more-asian-heads)
-* [http://neverwintervault.org/project/nwn1/hakpak/original-hakpak/kotor-heads](KotoR Heads)
+* [KotoR Heads](http://neverwintervault.org/project/nwn1/hakpak/original-hakpak/kotor-heads)
 
 ### Models
 
