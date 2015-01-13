@@ -1,6 +1,9 @@
-Author: Leo<br>
-Status: Draft<br>
-Date: 1/12/2015<br>
+### [[Home]] | [[Awakening Improvement Proposals]]
+
+#### Strength Based LBS
+Author: leo<br>
+Date: 2015-01-12<br>
+Status: Draft.<br>
 
 ### Heads
 * [TheBarbarian NWN Heads](http://neverwintervault.org/project/nwn1/images/texture/thebarbarian-nwn-heads) - This overrides most heads.
