@@ -1,6 +1,6 @@
 ### [[Home]] | [[Awakening Improvement Proposals]]
 
-#### Strength Based LBS
+#### Adding Custom Content.
 Author: leo<br>
 Date: 2015-01-12<br>
 Status: Draft.<br>
