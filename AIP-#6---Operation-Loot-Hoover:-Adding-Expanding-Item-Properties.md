@@ -14,8 +14,8 @@ Itemization in NWN isn't so great and also doesn't lend itself that well to rand
 * Damage Bonus Ranges: I.e. Damage Bonus 4-10 Fire.
 * +/- X% Spell Damage.
 * +/- X% Damage Bonus.
-* +/- X% Crit Damage Bonus. (See AIP #3)
-* +/- X% Crit Chance. (See AIP #3)
+* +/- X% Crit Damage Bonus. (See AIP #4)
+* +/- X% Crit Chance. (See AIP #4)
 * Stacking Damage Resistance/Soak.
 * +/- Spell DC.
 * +/- Ability Score Cap.
