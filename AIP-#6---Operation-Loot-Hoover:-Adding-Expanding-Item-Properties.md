@@ -18,7 +18,6 @@ Itemization in NWN isn't so great and also doesn't lend itself that well to rand
 * +/- X% Crit Chance. (See AIP #4)
 * Stacking Damage Resistance/Soak.
 * +/- Spell DC.
-* +/- Ability Score Cap.
 * +/- x% Movement Speed.
 * +/- x% Immunity.  E,g. +10% Immunity to Knockdown.
 * x% On hit effect/cast spell.  E,g. 5% chance to cast Destruction on hit.  Currently the OnHit stuff firing every hit is unusable.
