@@ -42,3 +42,4 @@ Unfortunately bugs will occur in any complex system, here are some things you ca
 
 ### Developer Resources
 * [[Constants]]
+* [Developer Module](https://dl.dropboxusercontent.com/u/32687721/ta_custom_content/ta_dev_mod.7z)
