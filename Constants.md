@@ -1,3 +1,5 @@
+### [[Home]]
+
 ### Constants
 
 The following is a list of constants used by the server.  Their ordering isn't perfect yet.  LOCATION_INVALID and
