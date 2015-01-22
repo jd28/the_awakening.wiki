@@ -71,4 +71,4 @@ In the hit chance column, which is the % chance that the monster will hit you, t
 |    #6   |    70   |       100        |       90        |     80% (95%)     |     40% (50%)   |
 
 **Wild Ideas**, crazy off the top of the head ideas to make this more fun.  May add more later:
-* Dwarven Defender in defensive stance could decrease their maximum chance of being hit.  So, say, a boss as 1 million AB, they could ensure that their max hit % was 70% instead of 80% and thus 52.5 after conceal and blind-fight on the first (and following attacks).
+* Dwarven Defender in defensive stance could decrease their maximum chance of being hit.  So, say, a boss has 120 AB, they could ensure that their max hit % was 70% instead of 80% and thus 52.5 after conceal and blind-fight on the first (and following attacks).
