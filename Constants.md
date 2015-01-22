@@ -1,8 +1,7 @@
 ### Constants
 
-#### 
-LOCATION_INVALID = Internal type.
-
+The following is a list of constants used by the server.  Their ordering isn't perfect yet.  LOCATION_INVALID and
+OBJECT_INVALID are not listed below as they are represented by internal types.
 
 #### ABILITY_*
 * ABILITY_STRENGTH = 0
