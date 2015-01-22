@@ -39,3 +39,6 @@ Unfortunately bugs will occur in any complex system, here are some things you ca
 * If the bug is a character bug please include the name of the character in your report so that it can be analyzed.  Don’t delete it until the issue is resolved
 
 * * *
+
+### Developer Resources
+* [[Constants]]
