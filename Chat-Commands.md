@@ -104,8 +104,8 @@ Commands shown in green must either be sent via tell or targeted with the comman
   * **powerattack**
   * **imppowerattack**
   * **defcast**
-  * **none** - Turns off combat modes.
-  * xpbank [on|off] - Turns on xpbank mode on or off.  If you have XP in your bank it allows you to double the XP received from monsters.  Half from the monster, half from your bank.
+  * **none** - Turns off any of the above combat modes.
+  * **xpbank [on|off]** - Turns on xpbank mode on or off.  If you have XP in your bank it allows you to double the XP received from monsters.  Half from the monster, half from your bank.
 
 #### !opt
 * Usage: **!opt [option]**
