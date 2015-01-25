@@ -96,27 +96,29 @@ Commands shown in green must either be sent via tell or targeted with the comman
 
 #### !mode
 * Usage: **!mode [mode]**
-* Description: Set a combat mode to automatically activate on attack.  (_See !list modes_)
+* Modes:
+  * **expertise**
+  * **impexpertise**
+  * **flurry**
+  * **rapidshot**
+  * **powerattack**
+  * **imppowerattack**
+  * **defcast**
+  * **none** - Turns off combat modes.
+  * xpbank [on|off] - Turns on xpbank mode on or off.  If you have XP in your bank it allows you to double the XP received from monsters.  Half from the monster, half from your bank.
 
-#### !mode xpbank
-* Usage: **!mode xpbank on** or **!mode xpbank off**
-* Description: Turns on xpbank mode on or off.  If you have XP in your bank it allows you to double the XP received from monsters.  Half from the monster, half from your bank.
-
-#### !opt dragshape
-* Usage: **!opt dragshape kin** or **!opt dragshape drag**
-* Description: Sets your preferred dragon shape polymorph to a dragon or dragonkin depending on your personal preference.
-
-#### !opt enhanced full
- * Usage: **!opt enhanced full**
- * Description: Enables full use of PAKs, required for new areas. Only need to set once.
-
-#### !opt helm
-* Usage: **!opt helm hide** or **!opt helm show**
-* Description: Allows you to hide or show your helmet while equipped in the helmet slot.
-
-#### !opt noblock
-* Usage: **!opt noblock [on|off]**
-* Description: Allows you to not block on other creatures.  I.e. you can pass through them and they through you.
+#### !opt
+* Usage: **!opt [option]**
+* Options:
+  * **dragshape [kin|drag]** - Sets your preferred dragon shape polymorph to a dragon or dragonkin depending on
+  your personal preference.
+  * **enhanced [basic|full]** - Enables basic or full use of PAKs, required for new areas. Only needs to be set
+  once.  The basic setting requires only the TLK and the ta_top_v01.hak.
+  * **helm [hide|show]** - Allows you to hide or show your helmet while equipped in the helmet slot.  Note this
+  works poorly with polymorphing characters.
+  * **noblock [on|off]** - Allows you to not block on other creatures.  I.e. you can pass through them and they through you.
+  * **appear off** - Allows you to turn off the Dragon Disciple or PM appearance change.
+  * **anims off** - Allows you to turn off the animations from fighting styles.
 
 #### !partyfix
 * Usage: **!partyfix**
