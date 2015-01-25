@@ -42,6 +42,34 @@
 * Specifics: With a simple weapon or a natural weapon, you may use your Wisdom modifier instead your Strength modifier on attack rolls.
 * Use: Automatic.
 
+**Merciless Assault:**
+* Requirement: 25 Strength
+* Duration: 60 seconds.
+* Specifics:
+  * 1 hitpoint / level
+  * +10 Regeneration / Round
+  * 5% immunity to all damage types.
+
+**Epic Merciless Assault:**
+* Requirement: 29 Strength, Merciless Assault
+* Duration: 120 seconds.
+* Uses per day: 2
+* Specifics:
+  * +1 Extra Attacks / Round
+  * 2 hitpoint / level
+  * +20 Regeneration / Round
+  * 5% immunity to all damage types.
+
+**Legendary Merciless Assault:**
+* Requirement: 33 Strength, Epic Merciless Assault
+* Duration: 180 seconds.
+* Uses per day: 3
+* Specifics:
+  * +2 Extra Attacks / Round
+  * 5 hitpoint / level
+  * +30 Regeneration / Round
+  * 10% immunity to all damage types.
+
 **Overwhelming Critical:** +1 to the critical hit threat range of the chosen weapon. This feat will NOT stack with the Weapon Master Ki Critical feat.
 
 **Unarmed Attack: Weapon Focus, Specialization, etc:** All of the unarmed attack weapon feats now also work with creature attacks in shifter forms.
