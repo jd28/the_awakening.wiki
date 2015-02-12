@@ -7,3 +7,4 @@
 * [[AIP #4 - Change critical hit multiplier & threat to % based system]] - _Accepted and Implemented_
 * [[AIP #5 - Operation Facelift: Adding Custom Content.]]
 * [[AIP #6 - Operation Loot Hoover: Adding/Expanding Item Properties]]
+* [[AIP #7 - Saying goodbye to Saves]]
