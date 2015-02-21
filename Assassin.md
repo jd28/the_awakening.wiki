@@ -8,7 +8,7 @@
 * **Level 20**: Darkness 2 Uses per Day.
 * **Level 25**: At level 25 Assassin’s may study the Way of the Ninja.  This grants the following bonuses, and also special combat animations (with the custom hak).  Naturally, the animations are totally optional.  This is available to non-paragon only.
   * **Requirements**:
-    * Improved Two-Weapon Fighting, Epic Reflexes, Weapon proficiency Exotic
+    * Improved Two-Weapon Fighting, Epic Reflexes
     * Ninja are unable to equip shields.
   * **Bonus**:
     * Ninja are able to add their Intelligence modifier to their AC.  Does not stack with Monk Wisdom AC!
