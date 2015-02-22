@@ -27,7 +27,7 @@
         * 30th: 60%
     * Damage Reduction: Damage reduction with a power of +5 plus 1 per 4 Monk levels above 20, soaking 1 point per Monk level above 20, and collapses after 5 * base Lore skill points of melee damage.  To a Maximum of 20/+10 collapsing at 300 points of melee damage.
     * Spell Absorption: Monk will be immune to 1 spell level per 5 levels above 20, e.g. At level 40, a monk with empty body will be immune to 4th level spells and below.
-* **(Improved) Ki Strike:** These feats each will add +1 to your base attack bonus, maximum +5.  This may not show on the character sheet, check the combat log to be sure.
+* **(Improved) Ki Strike:** These feats each will add +1 to your base attack bonus, maximum +5.  This may not show on the character sheet, check the combat log to be sure.  This **does not** count towards the +20 ab cap.
 * **Wholeness of Body:**
 
 ----
