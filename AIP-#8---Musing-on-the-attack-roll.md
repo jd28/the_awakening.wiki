@@ -69,9 +69,8 @@ the time it still affects your following attacks.
 #### Iteration penalty.
 
 Didn't think too much about this so I'll just throw out these:
-
-Non-monk: -10%
-Monk: -5%
+* Non-monk: -10%
+* Monk: -5%
 
 ### Defense
 
