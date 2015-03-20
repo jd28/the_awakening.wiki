@@ -1,5 +1,11 @@
 ### [[Home]]
 
+#### Statuses
+* Implemented: The proposal has been accepted and implemented.
+* Accepted: The proposal has been accepted.
+* Draft: The proposal is a draft of a proposal.
+* Exploration: The proposal explores an idea, these are not necessarily ever going to be placed into the game.
+
 #### Proposals
 * [[AIP #1 - Modify attack roll.]]
 * [[AIP #2 - Purple Knight Dragon Revamp.]]
