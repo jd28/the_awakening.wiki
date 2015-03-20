@@ -1,3 +1,10 @@
+### [[Home]] | [[Awakening Improvement Proposals]]
+
+#### Musing on the attack roll
+* Author: leo
+* Date: 2015-01-03
+* Status: Exploration
+
 **This is just musing, not anything beyond that.**
 
 In an ideal world (IMHO) NWN would not have a pseudo-turn based system
