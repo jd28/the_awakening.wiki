@@ -332,6 +332,14 @@ The following changes were motivated by a desire to increase the usefulness of a
     <td>x2</td>
   </tr>
 </table>
+  
+*Items - Armors*
+
+The maximum dexterity bonus for most armors have been increased as follows:
+
+Heavy - 6  
+Medium - 12  
+Light - 24  
 
 
 *Items - Miscellaneous*
