@@ -224,6 +224,6 @@ the future, feats and some other abilities will be restorable as well. It is unl
   * **none** - Removes weapon visual.
 
 #### !xpbank
-* Allows players to use their XP Banks. To see how many experience points are in your bank use "!xpbank". To withdraw XP use "!xpbank withdraw [amount]", e.g. "!xpbank withdraw 1000" would take 1000XP from your bank and give it to your current character. XP Banks are shared among all characters under the same player login. Currently the only way to deposit is by deleting a character.
+* Allows players to use their XP Banks. To see how many experience points are in your bank use "!xpbank". To withdraw XP use "!xpbank withdraw [amount]", e.g. "!xpbank withdraw 1000" would take 1000XP from your bank and give ~~it~~ 50% of it, 500xp to your current character. The other 50% are lost. XP Banks are shared among all characters under the same player login. Currently the only way to deposit is by deleting a character.
 
 (* Original Version Taken from NWVault posting, original author: FunkySwerve)
