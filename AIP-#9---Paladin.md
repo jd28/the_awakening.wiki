@@ -20,7 +20,8 @@ Since this proposal has a relatively radical idea in it, I will get right too a 
 
 * You may think removing Paladin spells is insane, but consider this: that opens up a new slot of a true caster class potentially.
 
-**Class Customizations**
+#### Class Customizations
+
 * **Level 1** - Divine Favor, Divine Grace, Divine Health, Lay on Hands
 * **Level 2** - aura of courage, smite evil
 * **Level 3** - remove disease, turn undead
@@ -33,7 +34,8 @@ Since this proposal has a relatively radical idea in it, I will get right too a 
 
 ---
 
-**Feat Customizations**
+#### Feat Customizations
+
 **Divine Favor**
 Uses: This ability may be activated three times per day, plus the character's charisma modifier.
 Duration: 1 round per Charisma modifier.
@@ -67,7 +69,7 @@ Notes: Great Smiting feats are no longer selectable but are inherent to the Pala
 
 ---
 
-Proposed Paladin Bonus Feats:
+#### Proposed Paladin Bonus Feats
 
 **Divine Epiphany**
 Description: +1 per Charisma modifier is added to the Paladin's attack roll.
