@@ -15,3 +15,4 @@
 * [[AIP #6 - Operation Loot Hoover: Adding/Expanding Item Properties]]
 * [[AIP #7 - Saying goodbye to Saves]]
 * [[AIP #8 - Musing on the attack roll]]
+* [[AIP #9 - Paladin]]
