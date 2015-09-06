@@ -6,11 +6,11 @@
 
 **Rationale:**
 
-Improve Paladins.  Ameliorate stat splitting where possible.
+Improve Paladins.
 
 **Stated Goals:**
 
-None
+Celebrate stat splitting.
 
 **Preface:**
 
