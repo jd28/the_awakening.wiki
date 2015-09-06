@@ -37,42 +37,44 @@ Since this proposal has a relatively radical idea in it, I will get right too a 
 #### Feat Customizations
 
 **Divine Favor**
-Uses: This ability may be activated three times per day, plus the character's charisma modifier.
-Duration: 1 round per Charisma modifier.
-Description: The caster gains a +1 bonus to attack and weapon damage rolls for every three caster levels (at
+* Uses: This ability may be activated three times per day, plus the character's charisma modifier.
+* Duration: 1 round per Charisma modifier.
+* Description: The caster gains a +1 bonus to attack and weapon damage rolls for every three caster levels (at
 least +1, to a maximum of +5).
-Notes: Divine Favor becomes the sole (probably) active feat that a Paladin must use.
+* Notes: Divine Favor becomes the sole (probably) active feat that a Paladin must use.
 
 **Divine Might:**
 
-Description: Does whatever it does now.
-Notes: Divine Might is no longer an active feat.  It modifies Divine Favor.
+* Description: Does whatever it does now.
+* Notes: Divine Might is no longer an active feat.  It modifies Divine Favor.
 
 **Divine Shield:**
 
-Description: Does whatever it does now.
-Notes: Divine Shield is no longer an active feat.  It modifies Divine Favor.
+* Description: Does whatever it does now.
+* Notes: Divine Shield is no longer an active feat.  It modifies Divine Favor.
 
 **Lay on Hands:**
 
-Description: At 20 Paladin and/or COT levels, works as heal.  At 30 Paladin and/or COT levels, works as Greater Restoration.
+* Description: At 20 Paladin and/or COT levels, works as heal.  At 30 Paladin and/or COT levels, works as Greater Restoration.
 
 **Paladin Resurrection:**
 
-Description: This feat works as a ranged Resurrection.  At level 25, this feat works as a ranged Resurrection that can resurrect all party members in a 5 meter radius..  At level 35, it become an area spell that can resurrect all party members in a 10 meter radius.
+* Description: This feat works as a ranged Resurrection.  At level 25, this feat works as a ranged Resurrection that can resurrect all party members in a 5 meter radius..  At level 35, it become an area spell that can resurrect all party members in a 10 meter radius.
 
 **Greater Smiting:**
-Description: Whenever the character makes a successful smite attack, it adds two times the character's level to damage. At levels 24, 28, 32, 36, 40, 44, 48, 52, 56, 60 an additional damage equal to the character's level is added.
-Notes: Great Smiting feats are no longer selectable but are inherent to the Paladin class.
+* Description: Whenever the character makes a successful smite attack, it adds two times the character's level to damage. At levels 24, 28, 32, 36, 40, 44, 48, 52, 56, 60 an additional damage equal to the character's level is added.
+* Notes: Great Smiting feats are no longer selectable but are inherent to the Paladin class.
 
-* **Smite Evil:** In addition to the damage dealt, the target will receive a 10% vulnerability to divine damage for 5 rounds.
+**Smite Evil:**
+* Modification: In addition to the damage dealt, the target will receive a 10% vulnerability to divine damage for 5 rounds.
 
 ---
 
 #### Proposed Paladin Bonus Feats
 
 **Divine Epiphany**
-Description: +1 per Charisma modifier is added to the Paladin's attack roll.
-Cap: Paladin + CoT + BG / 2
+
+* Description: +1 per Charisma modifier is added to the Paladin's attack roll.
+* Cap: Paladin + CoT + BG / 2
 
 _Etc, etc, etc_  You can see it would be quite easy to use former Paladin spells to modify the new Divine Favor OR add new active abilities.
