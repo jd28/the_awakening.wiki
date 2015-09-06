@@ -25,8 +25,9 @@ Since this proposal has a relatively radical idea in it, I will get right to _th
 * **Level 1** - Divine Favor, Divine Grace, Divine Health, Lay on Hands
 * **Level 2** - aura of courage, smite evil
 * **Level 3** - remove disease, turn undead
+* **Level 15:** Divine Feats double in duration.
 * **Level 20** - Greater Smiting (see below)
-* **Level 25:** TBD
+* **Level 25:** Divine Feats triple in duration.
 * **Level 30:** Summon Paladin Mount becomes a ranged Resurrection that can raise all party members in a 10 meter radius around the point of impact.
 * **Level 35:** See Smite Evil below.
 * **Level 40:** TBD
