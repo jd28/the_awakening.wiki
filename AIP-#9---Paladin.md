@@ -62,7 +62,7 @@ least +1, to a maximum of +5).
 * Description: This feat works as a ranged Resurrection.  At level 25, this feat works as a ranged Resurrection that can resurrect all party members in a 5 meter radius..  At level 35, it become an area spell that can resurrect all party members in a 10 meter radius.
 
 **Greater Smiting:**
-* Description: Whenever the character makes a successful smite attack, it adds two times the character's level to damage. At levels 24, 28, 32, 36, 40, 44, 48, 52, 56, 60 an additional damage equal to the character's level is added.
+* Description: Whenever the character makes a successful smite attack, it adds two times the character's level to damage. At levels 24, 28, 32, 36, 40, 44, 48, 52, and 56 an additional damage equal to the character's level is added.
 * Notes: Great Smiting feats are no longer selectable but are inherent to the Paladin class.
 
 **Smite Evil:**
