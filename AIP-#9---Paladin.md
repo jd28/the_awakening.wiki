@@ -10,7 +10,7 @@ Improve Paladins.
 
 **Stated Goals:**
 
-Celebrate stat splitting.
+Celebrate stat splitting.  Factor in saves somehow.
 
 **Preface:**
 
