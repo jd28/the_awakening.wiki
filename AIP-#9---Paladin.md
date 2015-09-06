@@ -14,7 +14,7 @@ Celebrate stat splitting.
 
 **Preface:**
 
-Since this proposal has a relatively radical idea in it, I will get right too a major architectural change:  removing Paladin spells.  Or rather than removing them a small selection of them are converted/re-purposed into Paladin bonus feats much like Crippling Strike for Rogue.
+Since this proposal has a relatively radical idea in it, I will get right to _the_ major architectural change:  removing Paladin spells.  Or rather than removing them a small selection of them are converted/re-purposed into Paladin bonus feats much like Crippling Strike for Rogue.
 
 **Notes:**
 
